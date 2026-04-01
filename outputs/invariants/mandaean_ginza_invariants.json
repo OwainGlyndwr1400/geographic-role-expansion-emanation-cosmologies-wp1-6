@@ -1,0 +1,137 @@
+{
+  "tradition": "mandaean_ginza",
+  "node_count": 8,
+  "edge_count": 7,
+  "depth": 5,
+  "diameter": 5,
+  "width": 2,
+  "leaf_count": 2,
+  "branching_node_count": 1,
+  "max_branching_factor": 2,
+  "mean_branching_factor": 1.1667,
+  "root": "great_life",
+  "leaves": [
+    "seven_planets",
+    "hibil_ziwa"
+  ],
+  "branching_nodes": [
+    "ptahil"
+  ],
+  "in_degree_sequence": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "out_degree_sequence": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "edge_type_counts": {
+    "fragmentation": 1,
+    "creation": 2,
+    "emanation": 3,
+    "contraction": 1
+  },
+  "functional_role_counts": {
+    "demiurge": 1,
+    "intermediary": 2,
+    "fallen": 1,
+    "process": 1,
+    "source": 1,
+    "matter": 1,
+    "first_emanation": 1
+  },
+  "depth_profile": {
+    "0": [
+      "great_life"
+    ],
+    "1": [
+      "yoshamin"
+    ],
+    "2": [
+      "abathur"
+    ],
+    "3": [
+      "ptahil"
+    ],
+    "4": [
+      "tibil",
+      "ruha"
+    ],
+    "5": [
+      "hibil_ziwa",
+      "seven_planets"
+    ]
+  },
+  "role_sequence_by_level": {
+    "0": [
+      "source"
+    ],
+    "1": [
+      "first_emanation"
+    ],
+    "2": [
+      "intermediary"
+    ],
+    "3": [
+      "demiurge"
+    ],
+    "4": [
+      "fallen",
+      "matter"
+    ],
+    "5": [
+      "intermediary",
+      "process"
+    ]
+  },
+  "betweenness_centrality": {
+    "great_life": 0.0,
+    "yoshamin": 0.1429,
+    "abathur": 0.2381,
+    "ptahil": 0.2857,
+    "ruha": 0.0952,
+    "seven_planets": 0.0,
+    "tibil": 0.0952,
+    "hibil_ziwa": 0.0
+  },
+  "closeness_centrality": {
+    "great_life": 0.0,
+    "yoshamin": 0.1429,
+    "abathur": 0.1905,
+    "ptahil": 0.2143,
+    "ruha": 0.2286,
+    "seven_planets": 0.2381,
+    "tibil": 0.2286,
+    "hibil_ziwa": 0.2381
+  },
+  "topological_sort": [
+    "great_life",
+    "yoshamin",
+    "abathur",
+    "ptahil",
+    "tibil",
+    "ruha",
+    "hibil_ziwa",
+    "seven_planets"
+  ],
+  "wl_hash_structure": "c643e4a312908894341d608ea3b65e13",
+  "wl_hash_with_roles": "efaca0643f5dbdbb75bb3840157b0e03",
+  "is_linear_chain": false,
+  "has_fallen_node": true,
+  "has_process_nodes": true,
+  "has_fragmentation_edge": true,
+  "has_contraction_edge": true,
+  "has_reflection_edge": false
+}

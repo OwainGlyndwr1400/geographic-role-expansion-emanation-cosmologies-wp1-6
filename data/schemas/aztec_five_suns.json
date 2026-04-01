@@ -1,0 +1,184 @@
+{
+  "tradition": "aztec_five_suns",
+  "tradition_full": "Aztec Five Suns Cosmogony (Nahuatl — Leyenda de los Soles / Florentine Codex)",
+  "source": "Leyenda de los Soles (Codex Chimalpopoca, c. 1558) and Florentine Codex Book 7 (Sahagun, 1577). The Five Suns is the central Aztec/Nahua creation myth describing five successive cosmic ages (suns), four of which are destroyed and replaced, culminating in the current fifth sun created by divine sacrifice at Teotihuacan.",
+  "scholarly_anchors": [
+    "Bierhorst, J. (1992). History and Mythology of the Aztecs: The Codex Chimalpopoca. University of Arizona Press.",
+    "Sahagun, B. de (1950-1982). Florentine Codex: General History of the Things of New Spain. Trans. Anderson & Dibble. School of American Research / University of Utah. (Book 7: The Sun, Moon, and Stars)",
+    "Taube, K. (1993). Aztec and Maya Myths. University of Texas Press.",
+    "Leon-Portilla, M. (1963). Aztec Thought and Culture. University of Oklahoma Press.",
+    "Townsend, R. F. (2000). The Aztecs. Thames & Hudson.",
+    "Matos Moctezuma, E. (1995). Life and Death in the Templo Mayor. University Press of Colorado."
+  ],
+  "encoding_version": "1.0",
+  "encoding_date": "2026-04-01",
+  "encoder": "Claude (Kairoz) + Erydir-Ceisiwr",
+  "source_note": "The Five Suns myth survives in three principal sources with different orderings: Leyenda de los Soles (Jaguar-Wind-Rain-Water-Movement), Historia de los Mexicanos por sus Pinturas (Water-Wind-Rain-Jaguar-Movement), and Codex Vaticanus A (another ordering). The variable ordering across sources is itself evidence for the parallel/branching reading over the sequential reading — if temporal order were essential to the cosmology, it would be fixed. The quincunx (four cardinal directions + center) mapping and the Calendar Stone's simultaneous depiction of all five suns further support the parallel encoding.",
+  "geographic_cultural_note": "Fully independent of all Mediterranean, Indian, Chinese, and Near Eastern traditions. Aztec tradition dates to 1300-1521 CE (Postclassic) but references Teotihuacan (c. 100 BCE - 550 CE) as a primordial cosmogonic site. Shares a Mesoamerican cultural zone with the Popol Vuh (Maya) — cross-influence on shared deities (Quetzalcoatl/Kukulkan) and calendar systems — but the Five Suns structure is distinctively Nahua/Aztec. No credible channel for Mediterranean, Gnostic, Neoplatonic, Kabbalistic, or Vedic structural influence. Independence assessment: HIGH.",
+
+  "nodes": [
+    {
+      "id": "ometeotl",
+      "name": "Ometeotl (Dual God / Primordial Source)",
+      "aliases": ["Ometeotl", "Lord of Duality", "Tonacatecuhtli", "Tonacacihuatl", "Ometecuhtli", "Omecihuatl", "Two-Lord/Two-Lady"],
+      "functional_role": "source",
+      "level": 0,
+      "source_reference": "Historia de los Mexicanos por sus Pinturas (c. 1531-1536): Ometeotl, the Lord of Duality dwelling in Omeyocan (Place of Duality), produces four Tezcatlipocas (Red, Black, White, Blue) who create the world. Leon-Portilla (1963, pp. 83-99) establishes Ometeotl as the supreme dual principle. The Leyenda de los Soles does not name a source explicitly but the Ometeotl framework is presupposed by the four presiding deities of the suns.",
+      "notes": "Ometeotl is a dual-gender primordial principle (Tonacatecuhtli + Tonacacihuatl = Lord + Lady of Sustenance). This parallels the Popol Vuh's Divine Triad as a co-present creative unity rather than a sequential emanation chain. The handoff suggested 'Void/Primordial Waters' as source, but Ometeotl provides a clearer single-root for the branching structure. The duality is absorbed into a single source node, consistent with the corpus convention (cf. Popol Vuh where three deities form one source node)."
+    },
+    {
+      "id": "nahui_ocelotl",
+      "name": "Nahui Ocelotl (4 Jaguar — First Sun)",
+      "aliases": ["First Sun", "Sun of Earth", "Tezcatlipoca's Sun", "4 Jaguar", "Ocelotonatiuh"],
+      "functional_role": "intermediary",
+      "level": 1,
+      "source_reference": "Leyenda de los Soles (Bierhorst 1992, pp. 142-144): 'The sun 4 Jaguar was the first sun... its sign was 4 Jaguar. And this sun, all who lived under it were eaten by jaguars.' Duration: 676 years (13 x 52). Presided over by Tezcatlipoca. Associated with the North direction. Inhabitants were giants who ate acorns (7 malinalli).",
+      "notes": "The first cosmic age, presided over by Tezcatlipoca (Black Tezcatlipoca). Destroyed when Tezcatlipoca ceased to be the sun and jaguars devoured the inhabitants. In the parallel encoding, this is a terminated branch — the sun's destruction is intrinsic to its identity as a failed age. The 'intermediary' role is chosen because each sun mediates between the source (Ometeotl) and the beings who live under it."
+    },
+    {
+      "id": "nahui_ehecatl",
+      "name": "Nahui Ehecatl (4 Wind — Second Sun)",
+      "aliases": ["Second Sun", "Sun of Wind", "Quetzalcoatl's Sun", "4 Wind", "Ehecatonatiuh"],
+      "functional_role": "intermediary",
+      "level": 1,
+      "source_reference": "Leyenda de los Soles (Bierhorst 1992, pp. 144-145): 'The sun 4 Wind... this sun was destroyed by wind. People were transformed into monkeys.' Duration: 364 years (7 x 52). Presided over by Quetzalcoatl (White Tezcatlipoca). Associated with the West direction.",
+      "notes": "The second cosmic age, presided over by Quetzalcoatl. Destroyed by hurricane-force winds. Inhabitants transformed into monkeys — a degradation/fragmentation motif parallel to the Popol Vuh's Wooden People becoming monkeys."
+    },
+    {
+      "id": "nahui_quiahuitl",
+      "name": "Nahui Quiahuitl (4 Rain — Third Sun)",
+      "aliases": ["Third Sun", "Sun of Fire Rain", "Tlaloc's Sun", "4 Rain", "Quiauhtonatiuh"],
+      "functional_role": "intermediary",
+      "level": 1,
+      "source_reference": "Leyenda de los Soles (Bierhorst 1992, pp. 145-146): 'The sun 4 Rain... it was destroyed by a rain of fire. The people were transformed into turkeys.' Duration: 312 years (6 x 52). Presided over by Tlaloc (god of rain). Associated with the South direction.",
+      "notes": "The third cosmic age, destroyed by a rain of fire (volcanic eruption or celestial fire). People transformed into birds/turkeys. Presided over by Tlaloc."
+    },
+    {
+      "id": "nahui_atl",
+      "name": "Nahui Atl (4 Water — Fourth Sun)",
+      "aliases": ["Fourth Sun", "Sun of Water", "Chalchiuhtlicue's Sun", "4 Water", "Atonatiuh"],
+      "functional_role": "intermediary",
+      "level": 1,
+      "source_reference": "Leyenda de los Soles (Bierhorst 1992, pp. 146-147): 'The sun 4 Water... a great flood came lasting 52 years. The people were transformed into fish.' Duration: 676 years (13 x 52). Presided over by Chalchiuhtlicue (Jade Skirt, goddess of water). Associated with the East direction.",
+      "notes": "The fourth cosmic age, destroyed by flood. The flood motif parallels the Popol Vuh's destruction of the Wooden People by flood and many other global flood traditions. Presided over by Chalchiuhtlicue."
+    },
+    {
+      "id": "teotihuacan_sacrifice",
+      "name": "Teotihuacan Sacrifice (Nanahuatzin's Self-Immolation)",
+      "aliases": ["Nanahuatzin's Sacrifice", "Teotexcalli", "The Divine Bonfire", "Creation at Teotihuacan"],
+      "functional_role": "process",
+      "level": 1,
+      "source_reference": "Leyenda de los Soles (Bierhorst 1992, pp. 148-150) and Florentine Codex Book 7, Chapters 2-3 (Sahagun/Anderson & Dibble): The gods gather at Teotihuacan ('Place Where Gods are Made'). They light a great divine fire (teotexcalli). Nanahuatzin, the humble pimpled god, throws himself into the fire and becomes the Fifth Sun. Tecuciztecatl, the proud god, hesitates and leaps second, becoming the Moon. The assembled gods then sacrifice themselves to set the sun in motion.",
+      "notes": "This is a PROCESS node encoding the cosmogonic sacrifice that creates the Fifth Sun. It is structurally parallel to the Vedic Purusha yajna (process node, voluntary sacrifice, multiple products). The sacrifice at Teotihuacan is the operative mechanism of creation — without it, the Fifth Sun does not exist. Encoded as a separate branch from the source alongside the four suns, not as part of the sequential chain, because the sacrifice is a qualitatively different act from the four ages (it is cosmogonic creation, not a cosmic age). The secondary sacrifice (all gods die to set the sun in motion) is absorbed into this node."
+    },
+    {
+      "id": "nahui_ollin",
+      "name": "Nahui Ollin (4 Movement — Fifth Sun / Current Age)",
+      "aliases": ["Fifth Sun", "Sun of Movement", "Sun of Earthquake", "Current Sun", "Ollintonatiuh"],
+      "functional_role": "intermediary",
+      "level": 2,
+      "source_reference": "Leyenda de los Soles (Bierhorst 1992, pp. 148-150): 'The fifth sun, its sign 4 Movement... And in this sun, so they say, there will be earthquakes and hunger, and so we will perish.' Florentine Codex Book 7: The Fifth Sun is created by Nanahuatzin's sacrifice at Teotihuacan. This is the current cosmic age, destined to be destroyed by earthquakes.",
+      "notes": "The current cosmic age, unique among the five suns because it was created through sacrifice rather than simple divine assignment. Its name (4 Movement/Earthquake) encodes its predicted mode of destruction. Encoded at level 2 as the product of the Teotihuacan sacrifice. Associated with the Center direction (completing the quincunx: North-West-South-East-Center)."
+    },
+    {
+      "id": "current_world",
+      "name": "Current World / Fifth Age Humanity",
+      "aliases": ["People of Bone and Maize", "Fifth Age Humanity", "Macehualli", "Current Humanity"],
+      "functional_role": "matter",
+      "level": 3,
+      "source_reference": "Leyenda de los Soles (Bierhorst 1992, pp. 150-155): After the Fifth Sun is created and set in motion, Quetzalcoatl descends to Mictlan (the underworld) to retrieve the bones of the previous humanity. Cihuacoatl grinds the bones with maize meal and the gods bleed upon the mixture to create the new humanity (macehualli, 'those deserved through sacrifice').",
+      "notes": "The material product of the Fifth Sun age. Humanity is created from a mix of ancestral bones and maize — paralleling the Popol Vuh's Maize People. The word macehualli ('those deserved through sacrifice') encodes the theological principle that humanity exists because the gods died for them. This is the terminal matter node."
+    }
+  ],
+
+  "edges": [
+    {
+      "source": "ometeotl",
+      "target": "nahui_ocelotl",
+      "relationship": "emanation",
+      "notes": "Ometeotl emanates the First Sun through the agency of Tezcatlipoca. 'Emanation' rather than 'creation' because the suns are expressions of the dual source's creative capacity, not manufactured objects."
+    },
+    {
+      "source": "ometeotl",
+      "target": "nahui_ehecatl",
+      "relationship": "emanation",
+      "notes": "Ometeotl emanates the Second Sun through the agency of Quetzalcoatl."
+    },
+    {
+      "source": "ometeotl",
+      "target": "nahui_quiahuitl",
+      "relationship": "emanation",
+      "notes": "Ometeotl emanates the Third Sun through the agency of Tlaloc."
+    },
+    {
+      "source": "ometeotl",
+      "target": "nahui_atl",
+      "relationship": "emanation",
+      "notes": "Ometeotl emanates the Fourth Sun through the agency of Chalchiuhtlicue."
+    },
+    {
+      "source": "ometeotl",
+      "target": "teotihuacan_sacrifice",
+      "relationship": "emanation",
+      "notes": "The divine gathering at Teotihuacan — the gods convene to create the Fifth Sun. This is a different kind of emanation from the four ages: a cosmogonic act rather than a cosmic age."
+    },
+    {
+      "source": "teotihuacan_sacrifice",
+      "target": "nahui_ollin",
+      "relationship": "creation",
+      "notes": "Nanahuatzin's self-immolation creates the Fifth Sun. 'Creation' rather than 'emanation' because the sacrifice is an active, voluntary, transformative act — parallel to the Popol Vuh's creative speech and the Vedic yajna."
+    },
+    {
+      "source": "nahui_ollin",
+      "target": "current_world",
+      "relationship": "creation",
+      "notes": "The Fifth Sun produces the current world and humanity. Quetzalcoatl retrieves bones from Mictlan; Cihuacoatl grinds them with maize; the gods bleed upon the mixture to create macehualli (humanity)."
+    }
+  ],
+
+  "topology": {
+    "node_count": 8,
+    "edge_count": 7,
+    "depth": 3,
+    "max_branching_factor": 5,
+    "shape": "branching_tree",
+    "distinctive_feature": "Highest branching factor at source level in the corpus (Br=5 at Ometeotl, vs Genesis Br=6 at level 1). Wide and shallow branching tree with four terminated leaf branches (destroyed suns) and one generative branch (sacrifice -> Fifth Sun -> current world). Second Mesoamerican tradition after Popol Vuh — both are branching trees but with very different structures (Five Suns is wide/shallow, Popol Vuh is deep with side-branches). Encodes failed creation as parallel terminated branches rather than sequential trial-and-error."
+  },
+
+  "alternative_encodings": {
+    "sequential_chain": {
+      "description": "Sequential linear chain (8 nodes, depth 7): Ometeotl -> Nahui Ocelotl -> Nahui Ehecatl -> Nahui Quiahuitl -> Nahui Atl -> Teotihuacan Sacrifice -> Nahui Ollin -> Current World. Each sun succeeds the previous one after destruction. Uses 'succession' edge type for sun-to-sun transitions.",
+      "scholarly_support": "Leon-Portilla (1963, pp. 37-42) treats the suns as 'successive cosmic ages' in a linear temporal scheme. The Leyenda de los Soles presents them in explicit temporal sequence: 'this sun came to an end... then it was the turn of the next sun' (Bierhorst 1992). The narrative logic is iterative trial-and-error.",
+      "priority": "HIGH — defensible alternative. The sequential reading reflects the narrative structure of any single text. Document both and compare GED assignments.",
+      "predicted_shape": "linear_chain",
+      "predicted_node_count": 8,
+      "predicted_depth": 7,
+      "effect": "Would reclassify the Five Suns from branching tree to linear chain. If it joins the linear-chain family, it would be a deep chain (d=7) sitting in the deep sub-cluster alongside Proclean, Sethian, and Valentinian."
+    },
+    "expanded_parallel": {
+      "description": "Expanded parallel encoding (10 nodes, depth 3, Br=5): adds Tecuciztecatl (Moon) as a second product of the sacrifice, and gods_sacrifice as a second process node that sets the sun in motion.",
+      "scholarly_support": "Florentine Codex Book 7 explicitly separates Nanahuatzin's sacrifice (creates sun) from the gods' sacrifice (sets sun in motion) and from Tecuciztecatl's leap (creates moon).",
+      "priority": "MEDIUM — more granular but adds complexity without changing family assignment",
+      "effect": "Adds 2 nodes and 2 edges. Same branching-tree assignment. More detailed but may over-encode."
+    }
+  },
+
+  "mesoamerican_comparison": {
+    "popol_vuh_parallel": "Both Mesoamerican traditions encode as branching trees with failed-creation motifs and sacrificial cosmogony. Key differences: (1) Five Suns is wide/shallow (Br=5, d=3), Popol Vuh is deep with side-branches (Br=4, d=6). (2) Five Suns encodes failed creation as parallel terminated branches; Popol Vuh encodes it as sequential trial-and-error within the tree. (3) Both feature sacrifice as cosmogonic mechanism — a potential Mesoamerican structural signature absent from Mediterranean and Near Eastern traditions (except Vedic Purusha, independently derived).",
+    "creation_by_trial_motif": "INTERPRETED: The creation-by-trial-and-error pattern (multiple failed creations before a successful one) is present in both Mesoamerican traditions and absent from all 22 Mediterranean/Asian/Near Eastern traditions in the corpus. If confirmed by further additions, this would constitute a Mesoamerican-specific structural signature within the branching-tree attractor."
+  },
+
+  "validation": {
+    "is_dag": true,
+    "single_root": true,
+    "root_node": "ometeotl",
+    "all_connected": true,
+    "node_count": 8,
+    "edge_count": 7,
+    "depth": 3,
+    "within_bounds": true,
+    "all_attributes_present": true,
+    "all_edges_labeled": true,
+    "shape": "branching_tree"
+  }
+}

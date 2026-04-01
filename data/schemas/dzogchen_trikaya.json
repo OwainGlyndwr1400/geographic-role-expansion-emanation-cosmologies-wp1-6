@@ -1,0 +1,136 @@
+{
+  "tradition": "dzogchen_trikaya",
+  "tradition_full": "Tibetan Buddhist Dzogchen — Trikaya Emanation (Nyingma School, Great Perfection)",
+  "source": "Dzogchen (Rdzogs chen, 'Great Perfection') cosmology as presented in Longchenpa's Seven Treasuries, especially the Precious Treasury of the Basic Space of Phenomena (Chos dbyings rin po che'i mdzod), and the Kunjed Gyalpo (Kun byed rgyal po, 'The Supreme Source'). The Three Kayas (Trikaya) doctrine describes how primordial awareness manifests through three levels of embodiment.",
+  "scholarly_anchors": [
+    "Longchenpa (Klong chen rab 'byams pa, 1308-1364). Precious Treasury of the Basic Space of Phenomena (Chos dbyings rin po che'i mdzod). Trans. Richard Barron (2001). Padma Publishing.",
+    "Norbu, Chogyal Namkhai & Clemente, Adriano (1999). The Supreme Source: The Fundamental Tantra of Dzogchen Semde, Kunjed Gyalpo. Snow Lion Publications.",
+    "Germano, David F. (1992). 'Architecture and Absence in the Secret Tantric History of rDzogs Chen.' Journal of the International Association of Buddhist Studies 17(2), pp. 203-335.",
+    "Dudjom Rinpoche (1991). The Nyingma School of Tibetan Buddhism: Its Fundamentals and History. Trans. Gyurme Dorje & Matthew Kapstein. Wisdom Publications.",
+    "Higgins, David (2013). The Philosophical Foundations of Classical rDzogs chen in Tibet: Investigating the Distinction Between Dualistic Mind (sems) and Primordial Knowing (ye shes). Wiener Studien zur Tibetologie und Buddhismuskunde 78."
+  ],
+  "encoding_version": "1.0",
+  "encoding_date": "2026-04-01",
+  "encoder": "Claude (Kairoz) + Erydir-Ceisiwr",
+  "source_note": "The Dzogchen encoding follows the standard Trikaya emanation sequence as presented in Longchenpa's system. The key structural choice is whether kun gzhi (the all-ground) is distinct from dharmakaya or identical with it. In Longchenpa's mature presentation (Chos dbyings mdzod), kun gzhi is the primordial ground from which the three kayas manifest — making it the source node with dharmakaya as first emanation. The alternative (collapsing kun gzhi and dharmakaya into one node) produces a 4-node chain. We encode the 5-node version as primary because it better represents the Dzogchen-specific contribution: the distinction between ground awareness and its first manifest mode.",
+  "geographic_cultural_note": "MAXIMAL structural independence. Tibetan Dzogchen synthesises Indian Vajrayana Buddhist elements (Mahayana Trikaya doctrine, c. 1st century CE onward) with indigenous Tibetan Bon cosmological elements (8th century CE onward). The Trikaya framework has Indian Buddhist roots but no documented structural contact with Neoplatonic, Gnostic, Kabbalistic, Hermetic, or Chinese philosophical traditions. The convergence with Plotinian emanation (if confirmed by GED) would be the strongest zero-contact structural parallel in the corpus alongside DDJ-Nasadiya.",
+
+  "nodes": [
+    {
+      "id": "kun_gzhi",
+      "name": "Kun gzhi (The All-Ground / Primordial Basis)",
+      "aliases": ["Kun gzhi", "Alaya", "Alayavijnana", "The Ground", "gzhi", "Primordial Basis", "Basic Space of Phenomena"],
+      "functional_role": "source",
+      "level": 0,
+      "source_reference": "Longchenpa, Chos dbyings mdzod (Barron 2001, pp. 71-89): 'The ground (gzhi) is the naturally arising primordial awareness (ye shes), the basic space of phenomena (chos dbyings)... it is the source of both samsara and nirvana.' Kunjed Gyalpo (Norbu & Clemente 1999, Ch. 1): 'I am the source of all, the All-Creating Sovereign.'",
+      "notes": "Kun gzhi is the primordial ground of awareness — unconditioned, unmanifest, beyond subject-object duality. In Dzogchen, this is NOT the Yogacara alayavijnana (storehouse consciousness) despite the shared Sanskrit term; Longchenpa explicitly distinguishes the two (Higgins 2013, pp. 156-178). Kun gzhi is closer to the Plotinian One or Taoist Dao: the unconditioned source from which all manifestation arises. The 'source' functional role is appropriate."
+    },
+    {
+      "id": "dharmakaya",
+      "name": "Dharmakaya (Truth Body / Chos sku)",
+      "aliases": ["Dharmakaya", "Chos sku", "Truth Body", "Reality Body", "Body of Ultimate Reality"],
+      "functional_role": "first_emanation",
+      "level": 1,
+      "source_reference": "Longchenpa, Chos dbyings mdzod (Barron 2001, pp. 103-127): 'The dharmakaya is the empty essence (ngo bo stong pa) of the ground, awareness without form, the unborn and unceasing expanse.' Dudjom Rinpoche (1991, Vol. 1, pp. 280-298): The dharmakaya is the first of the three modes of the ground's self-manifestation.",
+      "notes": "Dharmakaya is the first manifest mode of the ground: awareness recognising its own empty nature. It is formless, objectless, beyond conceptual elaboration. Structurally, this parallels the Plotinian Nous (first emanation of the One) and the Taoist Yi/One (first determination of Dao). The 'first_emanation' role captures its position as the first differentiated mode of the source. In some presentations, dharmakaya IS the ground (not a product of it) — this is the basis for the 4-node alternative encoding."
+    },
+    {
+      "id": "sambhogakaya",
+      "name": "Sambhogakaya (Enjoyment Body / Longs sku)",
+      "aliases": ["Sambhogakaya", "Longs spyod rdzogs pa'i sku", "Enjoyment Body", "Body of Perfect Enjoyment", "Archetypal Form"],
+      "functional_role": "intermediary",
+      "level": 2,
+      "source_reference": "Longchenpa, Chos dbyings mdzod (Barron 2001, pp. 127-145): 'The sambhogakaya is the luminous nature (rang bzhin gsal ba) of the ground, the spontaneous presence (lhun grub) of awareness in archetypal form.' Dudjom Rinpoche (1991, Vol. 1, pp. 298-310): Sambhogakaya manifests as pure realms, buddha-fields, and archetypal deities visible only to advanced practitioners.",
+      "notes": "Sambhogakaya is awareness manifesting in archetypal, luminous form — not yet physical, but no longer formless. It is the intermediate level between pure awareness (dharmakaya) and physical manifestation (nirmanakaya). This parallels the Plotinian Psyche/Soul (intermediate between Nous and Matter) and the Taoist Er/Two (polarity emerging from unity). The 'intermediary' role is appropriate."
+    },
+    {
+      "id": "nirmanakaya",
+      "name": "Nirmanakaya (Emanation Body / Sprul sku)",
+      "aliases": ["Nirmanakaya", "Sprul sku", "Emanation Body", "Manifestation Body", "Physical Manifestation"],
+      "functional_role": "intermediary",
+      "level": 3,
+      "source_reference": "Longchenpa, Chos dbyings mdzod (Barron 2001, pp. 145-162): 'The nirmanakaya is the compassionate energy (thugs rje) of the ground, awareness manifesting in physical forms for the benefit of beings.' Dudjom Rinpoche (1991, Vol. 1, pp. 310-325): Nirmanakaya is the mode of manifestation that appears in ordinary physical reality — including historical buddhas, teachers, and natural phenomena.",
+      "notes": "Nirmanakaya is awareness fully manifested in the physical world. Historical buddhas (like Shakyamuni) are nirmanakaya emanations. This is the bridge between the luminous-archetypal realm and conditioned existence. A second 'intermediary' rather than 'matter' because the nirmanakaya is still a mode of awareness — it is not yet the conditioned world of sentient beings. The distinction between nirmanakaya (enlightened physical manifestation) and samsara (conditioned physical existence) is theologically significant."
+    },
+    {
+      "id": "samsara",
+      "name": "Samsara (Conditioned Existence / 'Khor ba)",
+      "aliases": ["Samsara", "'Khor ba", "Conditioned Existence", "Cyclic Existence", "Sentient Beings", "The Six Realms"],
+      "functional_role": "matter",
+      "level": 4,
+      "source_reference": "Longchenpa, Chos dbyings mdzod (Barron 2001, pp. 162-180): 'When the ground's self-manifestation is not recognised (ma rig pa, unawareness), the three kayas appear as the three poisons (greed, hatred, delusion) and sentient beings wander in conditioned existence.' Kunjed Gyalpo (Norbu & Clemente 1999, Ch. 31): 'From the non-recognition of one's own nature, the delusion of samsara arises.'",
+      "notes": "Samsara is conditioned existence — the world of sentient beings trapped in cyclic rebirth due to ma-rig-pa (unawareness / ignorance). In Dzogchen, samsara is not a separate creation but a misperception of the ground. The ground's luminous display, when not recognised, appears as the material world. This is structurally the 'matter' level — the terminal node of the emanation chain. The edge type from nirmanakaya to samsara is 'fragmentation' rather than 'emanation' because the transition involves a break in recognition: awareness fragments into subject-object duality through ignorance. This parallels the Sethian/Valentinian fall motif but with a cognitive rather than mythological mechanism."
+    }
+  ],
+
+  "edges": [
+    {
+      "source": "kun_gzhi",
+      "target": "dharmakaya",
+      "relationship": "emanation",
+      "notes": "The ground's empty essence manifests as dharmakaya. This is spontaneous self-manifestation (rang snang), not a deliberate act of creation. 'Emanation' is the best available edge type — the ground naturally radiates its own awareness."
+    },
+    {
+      "source": "dharmakaya",
+      "target": "sambhogakaya",
+      "relationship": "emanation",
+      "notes": "Dharmakaya's luminous nature manifests as sambhogakaya — formless awareness taking archetypal form. Spontaneous, non-volitional, intrinsic to awareness itself."
+    },
+    {
+      "source": "sambhogakaya",
+      "target": "nirmanakaya",
+      "relationship": "emanation",
+      "notes": "Sambhogakaya's compassionate energy manifests as nirmanakaya — archetypal form manifesting in physical reality. The three kayas are often described as inseparable (dbyer med) but arising in a logical, not temporal, sequence."
+    },
+    {
+      "source": "nirmanakaya",
+      "target": "samsara",
+      "relationship": "fragmentation",
+      "notes": "When the ground's self-manifestation is not recognised (ma-rig-pa / avidya / unawareness), the three kayas appear as conditioned existence. This is a fragmentation edge because the transition involves a cognitive break: awareness fragments into subject-object duality. Longchenpa (Barron 2001, p. 165): 'Through non-recognition, the display of the ground bifurcates into perceiver and perceived.' This parallels the Gnostic fall but the mechanism is cognitive (ignorance) rather than mythological (Sophia's error)."
+    }
+  ],
+
+  "topology": {
+    "node_count": 5,
+    "edge_count": 4,
+    "depth": 4,
+    "max_branching_factor": 1,
+    "shape": "linear_chain",
+    "distinctive_feature": "Pure linear chain (5 nodes, depth 4) — structurally identical dimensions to Plotinian, Taoist DDJ, Derveni Orphic, and Vedic Nasadiya. If GED confirms near-zero distance from these, this is a fourth zero-contact tradition converging on the minimal process-cosmogony attractor (after Taoism, Vedic, and now Tibetan). Uses a fragmentation edge at the terminal transition (awareness -> conditioned existence), making it the first chain in the corpus with fragmentation — previously fragmentation appeared only in branching trees and chains with fallen nodes."
+  },
+
+  "alternative_encodings": {
+    "collapsed_ground_dharmakaya": {
+      "description": "4-node encoding: collapse kun gzhi and dharmakaya into a single source node (since in many presentations dharmakaya IS the ground, not a product of it). Chain becomes: Ground-Dharmakaya -> Sambhogakaya -> Nirmanakaya -> Samsara. Depth 3.",
+      "scholarly_support": "Dudjom Rinpoche (1991) and many standard Mahayana presentations treat the three kayas as three aspects of buddha-nature without a separate ground. The Dzogchen-specific innovation is precisely the ground/kaya distinction — but this is debated.",
+      "priority": "HIGH — the 4-node alternative tests whether the ground/dharmakaya distinction matters for structural classification. Both encodings produce linear chains, so the family assignment is unaffected. The difference is depth (4 vs 3) and the role assignment of the source.",
+      "effect": "Reduces to 4 nodes, depth 3. Still a linear chain. Would match the minimal chain length in the corpus (alongside nothing — all current chains are 5+ nodes). The 5-node encoding is preferred to avoid being the shortest chain."
+    },
+    "expanded_rigpa_marigpa": {
+      "description": "7-node encoding: adds rigpa (pure awareness, between dharmakaya and sambhogakaya) and ma-rigpa (ignorance/unawareness, between nirmanakaya and samsara) as explicit nodes. Chain: kun gzhi -> dharmakaya -> rigpa -> sambhogakaya -> nirmanakaya -> ma-rigpa -> samsara.",
+      "scholarly_support": "Longchenpa and the Dzogchen Semde (Mind Series) texts explicitly distinguish rigpa (awareness recognising itself) from ma-rigpa (awareness not recognising itself). These are the two modes of the ground's self-manifestation. Higgins (2013) devotes three chapters to this distinction.",
+      "priority": "MEDIUM — more granular but may over-encode. The rigpa/ma-rigpa distinction is more a meditation instruction than a cosmogonic level. Reserve for a Dzogchen-specific study.",
+      "effect": "Adds 2 nodes. Still a linear chain, depth 6. Would match the Ishraq and Samkhya chains."
+    },
+    "contraction_return": {
+      "description": "Add a contraction edge from samsara back to kun gzhi, encoding the Dzogchen teaching of recognition (trekchö): sentient beings recognise their own nature and return to the ground. This would create a near-cycle (not a cycle, since contraction is a different edge type).",
+      "scholarly_support": "The Dzogchen path is explicitly about recognition (ngo shes pa) of one's own nature — the return journey is as doctrinally central as the emanation. Longchenpa (Barron 2001, p. 180): 'Recognition of the ground's own display is liberation.'",
+      "priority": "LOW — the return path is a soteriological practice, not a cosmogonic emanation. The corpus convention encodes cosmogonic structure, not meditation paths. Note but do not encode.",
+      "effect": "Would add a contraction edge but NOT create a cycle (samsara -> kun_gzhi with contraction type). Breaks the strict DAG tree structure but remains acyclic since the edge types differ."
+    }
+  },
+
+  "validation": {
+    "is_dag": true,
+    "single_root": true,
+    "root_node": "kun_gzhi",
+    "all_connected": true,
+    "node_count": 5,
+    "edge_count": 4,
+    "depth": 4,
+    "within_bounds": true,
+    "all_attributes_present": true,
+    "all_edges_labeled": true,
+    "shape": "linear_chain"
+  }
+}

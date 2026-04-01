@@ -1,0 +1,104 @@
+{
+  "tradition": "dzogchen_trikaya",
+  "node_count": 5,
+  "edge_count": 4,
+  "depth": 4,
+  "diameter": 4,
+  "width": 1,
+  "leaf_count": 1,
+  "branching_node_count": 0,
+  "max_branching_factor": 1,
+  "mean_branching_factor": 1.0,
+  "root": "kun_gzhi",
+  "leaves": [
+    "samsara"
+  ],
+  "branching_nodes": [],
+  "in_degree_sequence": [
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "out_degree_sequence": [
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "edge_type_counts": {
+    "fragmentation": 1,
+    "emanation": 3
+  },
+  "functional_role_counts": {
+    "intermediary": 2,
+    "source": 1,
+    "matter": 1,
+    "first_emanation": 1
+  },
+  "depth_profile": {
+    "0": [
+      "kun_gzhi"
+    ],
+    "1": [
+      "dharmakaya"
+    ],
+    "2": [
+      "sambhogakaya"
+    ],
+    "3": [
+      "nirmanakaya"
+    ],
+    "4": [
+      "samsara"
+    ]
+  },
+  "role_sequence_by_level": {
+    "0": [
+      "source"
+    ],
+    "1": [
+      "first_emanation"
+    ],
+    "2": [
+      "intermediary"
+    ],
+    "3": [
+      "intermediary"
+    ],
+    "4": [
+      "matter"
+    ]
+  },
+  "betweenness_centrality": {
+    "kun_gzhi": 0.0,
+    "dharmakaya": 0.25,
+    "sambhogakaya": 0.3333,
+    "nirmanakaya": 0.25,
+    "samsara": 0.0
+  },
+  "closeness_centrality": {
+    "kun_gzhi": 0.0,
+    "dharmakaya": 0.25,
+    "sambhogakaya": 0.3333,
+    "nirmanakaya": 0.375,
+    "samsara": 0.4
+  },
+  "topological_sort": [
+    "kun_gzhi",
+    "dharmakaya",
+    "sambhogakaya",
+    "nirmanakaya",
+    "samsara"
+  ],
+  "wl_hash_structure": "b31ca6b0251bedeec7ccf9735f205c18",
+  "wl_hash_with_roles": "66a2c4dc258e5d86598279863b9c540f",
+  "is_linear_chain": true,
+  "has_fallen_node": false,
+  "has_process_nodes": false,
+  "has_fragmentation_edge": true,
+  "has_contraction_edge": false,
+  "has_reflection_edge": false
+}

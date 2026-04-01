@@ -1,0 +1,182 @@
+{
+  "tradition": "mandaean_ginza",
+  "tradition_full": "Mandaean Cosmology — Ginza Rba (Great Treasure / Great Book)",
+  "source": "The Ginza Rba (Ginza Rabba, 'Great Treasure') is the principal sacred text of the Mandaean religion, compiled c. 3rd-7th century CE from earlier materials. The Right Ginza (Ginza Yamina) contains cosmological and theological material describing the World of Light, the World of Darkness, and the creation of the material world. The Left Ginza (Ginza Smala) contains liturgical material for the dead.",
+  "scholarly_anchors": [
+    "Drower, E. S. (1960). The Secret Adam: A Study of Nasoraean Gnosis. Clarendon Press, Oxford.",
+    "Drower, E. S. (trans.) (1959). The Thousand and Twelve Questions (Alf Trisar Suialia). Akademie-Verlag, Berlin.",
+    "Buckley, Jorunn Jacobsen (2002). The Mandaeans: Ancient Texts and Modern People. Oxford University Press.",
+    "Lupieri, Edmondo (2002). The Mandaeans: The Last Gnostics. Trans. Charles Hindley. Eerdmans.",
+    "Aldihisi, Sabih (2008). The Story of Creation in the Mandaean Holy Book, the Ginza Rba. PhD dissertation, University College London.",
+    "Gelbert, Carlos (2011). Ginza Rba. (Mandaean community translation, Sydney)."
+  ],
+  "encoding_version": "1.0",
+  "encoding_date": "2026-04-01",
+  "encoder": "Claude (Kairoz) + Erydir-Ceisiwr",
+  "source_note": "The Mandaean cosmological hierarchy is reconstructed primarily from the Right Ginza (Books 1-3, 15-18) and the Alf Trisar Suialia. The cosmology describes a strict dualism between the World of Light (alma d-nhura) and the World of Darkness (alma d-hshuka), with the material world (Tibil) created by a demiurge figure (Ptahil) who acts under the influence of both realms. The encoding follows Drower (1960) and Buckley (2002) for the structural hierarchy. NOTE: The Mandaean tradition is a living religion with c. 60,000-70,000 adherents globally (primarily Iraq, Iran, and diaspora). Sources are treated with scholarly respect.",
+  "geographic_cultural_note": "HIGH independence from Nag Hammadi Gnostic traditions. The Mandaean community developed in the Mesopotamian river regions (southern Iraq/Khuzestan, Iran), using Mandaic (Eastern Aramaic) as their liturgical language. Scholarly debate exists on the relationship to early Jewish-Christian movements: Drower (1960) argued for pre-Christian origins; Buckley (2002) and Lupieri (2002) identify both Enochic/Jewish and Iranian elements but no documented structural convergence with Greek philosophical emanationism (Neoplatonism) or with the Nag Hammadi Coptic Gnostic corpus. Reed (2005) discusses Enochic influences but these are thematic, not structural. The Mandaean dualism (Light vs Darkness) has parallels with Zoroastrian and Manichaean dualism but the specific cosmological hierarchy (Great Life -> Uthras -> Ptahil -> Tibil; Ruha and Seven Planets as adversaries) is structurally distinctive.",
+
+  "nodes": [
+    {
+      "id": "great_life",
+      "name": "The Great Life (Hayyi Rabbi / Mana Rabba)",
+      "aliases": ["Hayyi Rabbi", "The Great Life", "Mana Rabba", "The Great Mind", "The King of Light", "Malka d-Nhura"],
+      "functional_role": "source",
+      "level": 0,
+      "source_reference": "Ginza Rba, Right Ginza Book 1 (Drower 1960, pp. 3-15; Aldihisi 2008, Ch. 2): 'In the name of the Great Life (Hayyi Rabbi), sublime light, supreme over all works.' The Great Life is the primordial source of all light, truth, and being. Drower (1960, p. 73): 'The Great Life is the First Principle, from whom all Uthras (light-beings) emanate.'",
+      "notes": "The Great Life (Hayyi Rabbi) is the supreme source of the Mandaean cosmos — uncreated, self-subsistent, and the origin of all light-world beings. Functionally equivalent to the Sethian Invisible Spirit, the Plotinian One, and the Kabbalistic Ain Sof. Some texts use 'Mana Rabba' (Great Mind) as a near-synonym. The source role is unambiguous."
+    },
+    {
+      "id": "yoshamin",
+      "name": "Yoshamin (First Uthra / First Emanation)",
+      "aliases": ["Yoshamin", "Joshamin", "Second Life", "First Uthra"],
+      "functional_role": "first_emanation",
+      "level": 1,
+      "source_reference": "Ginza Rba, Right Ginza Books 1-3 (Drower 1960, pp. 73-89): Yoshamin is the first Uthra (light-being) emanated from the Great Life. He is sometimes called 'Second Life.' In the Alf Trisar Suialia (Drower 1959), Yoshamin is described as the first and highest of the Uthras who dwell in the World of Light.",
+      "notes": "Yoshamin is the first emanated being from the Great Life — the senior Uthra who heads the light-world hierarchy. His role parallels the Plotinian Nous (first emanation from the One) and the Sethian Barbelo (first emanation from the Invisible Spirit). The 'first_emanation' role is appropriate."
+    },
+    {
+      "id": "abathur",
+      "name": "Abathur (The Weigher / Guardian of the Scales)",
+      "aliases": ["Abathur", "Abatur", "Abathur Muzania", "The Ancient One", "Old-Father"],
+      "functional_role": "intermediary",
+      "level": 2,
+      "source_reference": "Ginza Rba, Right Ginza Book 3 (Drower 1960, pp. 89-105): Abathur is the Uthra who sits at the boundary between the World of Light and the lower realms, weighing souls. He is the father of Ptahil. Buckley (2002, pp. 23-27): Abathur occupies a liminal position — not fully in the World of Light (he is described as having 'failed to rise') and not in the World of Darkness.",
+      "notes": "Abathur is a critical structural node: he sits at the boundary between the light-world and the material/dark realms. He is the father of Ptahil (the demiurge) and the weigher of souls — a liminal intermediary figure. His position is theologically ambiguous: he is an Uthra (light-being) but one who has been diminished or has 'failed to rise fully.' The 'intermediary' role captures his boundary position."
+    },
+    {
+      "id": "ptahil",
+      "name": "Ptahil (The Demiurge / Creator of the Material World)",
+      "aliases": ["Ptahil", "Ptahil-Uthra", "The Fourth Life", "The Maker"],
+      "functional_role": "demiurge",
+      "level": 3,
+      "source_reference": "Ginza Rba, Right Ginza Books 3, 15 (Drower 1960, pp. 105-125): Ptahil is the Uthra sent by the World of Light to create the material world (Tibil). He descends from Abathur and attempts creation but fails — his initial creation is formless and chaotic. Ruha and the dark forces then collaborate/interfere with his creation. Buckley (2002, pp. 27-32): 'Ptahil is the Mandaean demiurge, but unlike the Gnostic demiurge, he is not evil — he is incompetent. He creates inadequately, and the dark powers exploit his failure.'",
+      "notes": "Ptahil is the Mandaean demiurge — structurally equivalent to the Valentinian Demiurge (Ialdabaoth) but with a crucial difference: Ptahil is not malicious, merely inadequate. He is an Uthra (light-being) who fails in his creative task, and his failure allows the dark powers (Ruha) to interfere. This positions him between the light-world hierarchy (he is sent by it) and the material world (he creates it poorly). The 'demiurge' role is exact. The bifurcation happens here: Ptahil's creation produces both the material world (Tibil) and attracts the interference of Ruha and the dark powers."
+    },
+    {
+      "id": "ruha",
+      "name": "Ruha (The Spirit of Evil / Queen of Darkness)",
+      "aliases": ["Ruha", "Ruha d-Qudsha", "The Holy Spirit (ironic)", "Queen of Darkness", "Mother of the Planets"],
+      "functional_role": "fallen",
+      "level": 4,
+      "source_reference": "Ginza Rba, Right Ginza Books 3, 9, 15 (Drower 1960, pp. 125-150): Ruha is the spirit of evil and mother of the Seven Planets (the planetary archons who rule the material world). She exists in the World of Darkness and interferes with Ptahil's creation. Lupieri (2002, pp. 37-45): 'Ruha is not a Uthra — she belongs to the World of Darkness. Her name ironically means \"spirit\" (cognate with Hebrew ruach), but in Mandaean theology she is the adversary of the light.'",
+      "notes": "Ruha is the principal antagonist of the Mandaean cosmos — the spirit of evil who, along with her sons (the Seven Planets/archons), traps souls in the material world. She is NOT an emanation of the Great Life — she belongs to a parallel realm of Darkness. In the encoding, she is connected to Ptahil because she enters the creation narrative at the point of Ptahil's failure. The 'fallen' role is appropriate: she is a fallen/dark being who corrupts creation. The edge from Ptahil to Ruha is 'fragmentation' because Ptahil's failed creation opens the door to dark interference. This is the structural bifurcation: Ptahil produces both Tibil (material world) and draws in Ruha (dark interference)."
+    },
+    {
+      "id": "seven_planets",
+      "name": "The Seven Planets (Archons / Shbiahia)",
+      "aliases": ["Seven Planets", "Shbiahia", "Planetary Archons", "Sons of Ruha", "The Seven"],
+      "functional_role": "intermediary",
+      "level": 5,
+      "source_reference": "Ginza Rba, Right Ginza Books 9, 15 (Drower 1960, pp. 150-165): The Seven Planets are the sons of Ruha who rule the material world as archons. They control the zodiac, fate, and the material prison of the soul. Buckley (2002, pp. 35-40): The Seven correspond to the classical planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) and function as jailers of the soul.",
+      "notes": "The Seven Planets are the archonic rulers of the material world — sons of Ruha who enforce the imprisonment of souls in matter. They parallel the Sethian/Valentinian archons and the Manichaean demons. Functionally they are intermediaries within the dark branch, mediating between Ruha (the principle of evil) and the material world."
+    },
+    {
+      "id": "tibil",
+      "name": "Tibil (The Material World / Earth)",
+      "aliases": ["Tibil", "Tibil Ziwa", "Earth", "The Material World", "The Created World"],
+      "functional_role": "matter",
+      "level": 4,
+      "source_reference": "Ginza Rba, Right Ginza Books 3, 15 (Drower 1960, pp. 125-140): Tibil is the material world created by Ptahil — the Earth and all physical existence. It is a flawed creation, shaped by Ptahil's inadequacy and Ruha's interference. Souls from the World of Light are trapped in physical bodies in Tibil.",
+      "notes": "Tibil is the material world — the product of Ptahil's demiurgic creation. It is the terminal matter node on the light-side path. Unlike the Gnostic material world (which is entirely evil), the Mandaean Tibil is ambiguous: it is flawed but contains trapped light-souls who can be redeemed through Mandaean rituals (masbuta, baptism). The 'matter' role is appropriate."
+    },
+    {
+      "id": "hibil_ziwa",
+      "name": "Hibil Ziwa (The Cosmic Redeemer)",
+      "aliases": ["Hibil Ziwa", "Hibil", "Abel-Ziwa", "The Radiant Hibil", "The Saviour"],
+      "functional_role": "process",
+      "level": 5,
+      "source_reference": "Ginza Rba, Right Ginza Books 5-6 and Left Ginza (Drower 1960, pp. 165-195): Hibil Ziwa is the great Uthra (light-being) who descends from the World of Light into the World of Darkness to rescue trapped souls. He is the Mandaean redeemer figure — the one who enters darkness, defeats/outwits Ruha and the archons, and facilitates the ascent of souls. Lupieri (2002, pp. 45-55): 'Hibil Ziwa is the central salvific figure of Mandaean theology, comparable to the Gnostic Christ or the Manichaean Jesus of Light.'",
+      "notes": "Hibil Ziwa is a PROCESS node encoding the salvific descent-and-return: a light-being who enters the material/dark realm to rescue souls. He is structurally parallel to the Popol Vuh Hero Twins (descent into Xibalba, defeat of death lords, resurrection) and to the Gnostic Christ/Soter figures. The 'process' role is chosen because Hibil Ziwa's function is mediating/operational — he facilitates the redemption process rather than being a permanent cosmological level. The edge from Tibil to Hibil Ziwa is 'contraction' (return from the material/fallen state toward the light)."
+    }
+  ],
+
+  "edges": [
+    {
+      "source": "great_life",
+      "target": "yoshamin",
+      "relationship": "emanation",
+      "notes": "The Great Life emanates Yoshamin as the first Uthra. Spontaneous light-world emanation."
+    },
+    {
+      "source": "yoshamin",
+      "target": "abathur",
+      "relationship": "emanation",
+      "notes": "Yoshamin emanates Abathur. The light-world hierarchy descends through successive Uthras."
+    },
+    {
+      "source": "abathur",
+      "target": "ptahil",
+      "relationship": "emanation",
+      "notes": "Abathur emanates Ptahil, his son, who is sent to create the material world. This is the last purely light-world emanation before the demiurgic act."
+    },
+    {
+      "source": "ptahil",
+      "target": "tibil",
+      "relationship": "creation",
+      "notes": "Ptahil creates the material world (Tibil). 'Creation' rather than 'emanation' because Ptahil actively attempts to construct the world (and partially fails). This is demiurgic creation, not spontaneous overflow."
+    },
+    {
+      "source": "ptahil",
+      "target": "ruha",
+      "relationship": "fragmentation",
+      "notes": "Ptahil's failed/inadequate creation opens the door for Ruha (the dark spirit) to interfere. The 'fragmentation' edge encodes the structural bifurcation: Ptahil's demiurgic act produces both the material world (Tibil) AND attracts dark interference (Ruha). This is not a causal emanation but a cosmic rupture — the point where light-world creation fractures and darkness enters."
+    },
+    {
+      "source": "ruha",
+      "target": "seven_planets",
+      "relationship": "creation",
+      "notes": "Ruha produces her seven sons, the planetary archons, who rule over the material world. 'Creation' because Ruha actively generates them as agents of control."
+    },
+    {
+      "source": "tibil",
+      "target": "hibil_ziwa",
+      "relationship": "contraction",
+      "notes": "Hibil Ziwa descends into the material world to rescue trapped souls. The 'contraction' edge encodes the redemptive return: a light-being enters darkness to bring souls back toward the light. This parallels the Popol Vuh's Hero Twins contraction from Xibalba and the Trimorphic Protennoia's descent of the Voice."
+    }
+  ],
+
+  "topology": {
+    "node_count": 8,
+    "edge_count": 7,
+    "depth": 5,
+    "max_branching_factor": 2,
+    "shape": "branching_tree",
+    "distinctive_feature": "Branching tree with Br=2 at the demiurge level (Ptahil bifurcates into material world + dark branch). This tests the hypothesis that dualistic cosmologies produce branching structures. The branching point is NOT at the source (the Great Life is purely good) but at the demiurge (Ptahil's failure creates the bifurcation). This is a mid-level branch, unlike Genesis (top-level branch from Elohim) or Manichaean (multi-level branching). Features both fragmentation (Ptahil -> Ruha) and contraction (Tibil -> Hibil Ziwa) edges — the only schema in the corpus to use both in a branching tree. The redeemer figure (Hibil Ziwa) as a process node parallels the Popol Vuh Hero Twins."
+  },
+
+  "alternative_encodings": {
+    "top_level_bifurcation": {
+      "description": "Move the bifurcation to the source level: Great Life produces both the Light-World hierarchy AND the World of Darkness as parallel branches. This would give Br=2 at the source with two fully separate chains descending from it.",
+      "scholarly_support": "Some Mandaean texts present Light and Darkness as co-eternal and co-originary (neither derives from the other). Drower (1960, p. 73) notes that 'the dualism of Light and Darkness is fundamental and irreducible.' Under this reading, the World of Darkness does not emerge from Ptahil's failure but exists independently.",
+      "priority": "MEDIUM — would change the branching point from level 3 to level 0. The choice depends on whether darkness is secondary (emerges from light-world failure) or primordial (co-eternal with light). Most Mandaean scholars lean toward the secondary reading for the Ginza Rba's narrative.",
+      "effect": "Requires a second root or a meta-source above both Light and Darkness. Would violate single-root contract unless a 'Primordial Duality' node is added at level 0."
+    },
+    "without_hibil_ziwa": {
+      "description": "Remove Hibil Ziwa (7 nodes). The redemptive descent is a soteriological narrative, not strictly part of the cosmogonic hierarchy.",
+      "scholarly_support": "Aldihisi (2008) treats the Hibil Ziwa narrative as a separate mythic cycle from the creation account proper.",
+      "priority": "LOW — Hibil Ziwa adds structural richness (process node + contraction edge) that aids comparison with the Popol Vuh and Trimorphic Protennoia.",
+      "effect": "Removes 1 node and 1 edge. Still a branching tree (Br=2 at Ptahil). Loses the contraction edge."
+    },
+    "expanded_uthra_hierarchy": {
+      "description": "Add Manda d-Hiia (Knowledge of Life) as an additional Uthra between Yoshamin and Abathur. This is the figure who gives the Mandaeans their name (Mandaean = 'those who know').",
+      "scholarly_support": "Buckley (2002, pp. 20-23) identifies Manda d-Hiia as a key light-world figure, possibly the most important Uthra in Mandaean theology after Hibil Ziwa.",
+      "priority": "MEDIUM — adds one node to the light-world chain. Would increase depth to 6.",
+      "effect": "9 nodes, depth 6, still branching tree."
+    }
+  },
+
+  "validation": {
+    "is_dag": true,
+    "single_root": true,
+    "root_node": "great_life",
+    "all_connected": true,
+    "node_count": 8,
+    "edge_count": 7,
+    "depth": 5,
+    "within_bounds": true,
+    "all_attributes_present": true,
+    "all_edges_labeled": true,
+    "shape": "branching_tree"
+  }
+}

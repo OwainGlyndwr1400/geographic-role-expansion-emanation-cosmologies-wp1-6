@@ -1,0 +1,127 @@
+{
+  "tradition": "aztec_five_suns",
+  "node_count": 8,
+  "edge_count": 7,
+  "depth": 3,
+  "diameter": 4,
+  "width": 5,
+  "leaf_count": 5,
+  "branching_node_count": 1,
+  "max_branching_factor": 5,
+  "mean_branching_factor": 2.3333,
+  "root": "ometeotl",
+  "leaves": [
+    "nahui_ocelotl",
+    "nahui_ehecatl",
+    "nahui_quiahuitl",
+    "nahui_atl",
+    "current_world"
+  ],
+  "branching_nodes": [
+    "ometeotl"
+  ],
+  "in_degree_sequence": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "out_degree_sequence": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    5
+  ],
+  "edge_type_counts": {
+    "creation": 2,
+    "emanation": 5
+  },
+  "functional_role_counts": {
+    "intermediary": 5,
+    "process": 1,
+    "source": 1,
+    "matter": 1
+  },
+  "depth_profile": {
+    "0": [
+      "ometeotl"
+    ],
+    "1": [
+      "nahui_ocelotl",
+      "nahui_ehecatl",
+      "nahui_quiahuitl",
+      "nahui_atl",
+      "teotihuacan_sacrifice"
+    ],
+    "2": [
+      "nahui_ollin"
+    ],
+    "3": [
+      "current_world"
+    ]
+  },
+  "role_sequence_by_level": {
+    "0": [
+      "source"
+    ],
+    "1": [
+      "intermediary",
+      "intermediary",
+      "intermediary",
+      "intermediary",
+      "process"
+    ],
+    "2": [
+      "intermediary"
+    ],
+    "3": [
+      "matter"
+    ]
+  },
+  "betweenness_centrality": {
+    "ometeotl": 0.0,
+    "nahui_ocelotl": 0.0,
+    "nahui_ehecatl": 0.0,
+    "nahui_quiahuitl": 0.0,
+    "nahui_atl": 0.0,
+    "teotihuacan_sacrifice": 0.0476,
+    "nahui_ollin": 0.0476,
+    "current_world": 0.0
+  },
+  "closeness_centrality": {
+    "ometeotl": 0.0,
+    "nahui_ocelotl": 0.1429,
+    "nahui_ehecatl": 0.1429,
+    "nahui_quiahuitl": 0.1429,
+    "nahui_atl": 0.1429,
+    "teotihuacan_sacrifice": 0.1429,
+    "nahui_ollin": 0.1905,
+    "current_world": 0.2143
+  },
+  "topological_sort": [
+    "ometeotl",
+    "nahui_ocelotl",
+    "nahui_ehecatl",
+    "nahui_quiahuitl",
+    "nahui_atl",
+    "teotihuacan_sacrifice",
+    "nahui_ollin",
+    "current_world"
+  ],
+  "wl_hash_structure": "8666c36b1abafa0e28aba88cb1e604af",
+  "wl_hash_with_roles": "4306c462c1f4e9d393e4f2ce1c0290d4",
+  "is_linear_chain": false,
+  "has_fallen_node": false,
+  "has_process_nodes": true,
+  "has_fragmentation_edge": false,
+  "has_contraction_edge": false,
+  "has_reflection_edge": false
+}

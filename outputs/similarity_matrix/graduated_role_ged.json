@@ -1,0 +1,1202 @@
+{
+  "aztec_five_suns vs book_of_revelation": {
+    "graduated_role_ged": 9.0,
+    "normalized_graduated_role_ged": 0.6923
+  },
+  "aztec_five_suns vs bundahishn_zoroastrian": {
+    "graduated_role_ged": 9.3,
+    "normalized_graduated_role_ged": 0.7154
+  },
+  "aztec_five_suns vs chaldean": {
+    "graduated_role_ged": 10.1,
+    "normalized_graduated_role_ged": 0.7769
+  },
+  "aztec_five_suns vs derveni_orphic": {
+    "graduated_role_ged": 10.4,
+    "normalized_graduated_role_ged": 0.8667
+  },
+  "aztec_five_suns vs dzogchen_trikaya": {
+    "graduated_role_ged": 10.9,
+    "normalized_graduated_role_ged": 0.9083
+  },
+  "aztec_five_suns vs enochian_watchers": {
+    "graduated_role_ged": 10.8,
+    "normalized_graduated_role_ged": 0.8308
+  },
+  "aztec_five_suns vs genesis_creationist": {
+    "graduated_role_ged": 8.2,
+    "normalized_graduated_role_ged": 0.5467
+  },
+  "aztec_five_suns vs gospel_of_mary": {
+    "graduated_role_ged": 11.4,
+    "normalized_graduated_role_ged": 0.7125
+  },
+  "aztec_five_suns vs hermetic": {
+    "graduated_role_ged": 6.2,
+    "normalized_graduated_role_ged": 0.4133
+  },
+  "aztec_five_suns vs ishraq_illuminationist": {
+    "graduated_role_ged": 10.6,
+    "normalized_graduated_role_ged": 0.7571
+  },
+  "aztec_five_suns vs lurianic_kabbalistic": {
+    "graduated_role_ged": 9.9,
+    "normalized_graduated_role_ged": 0.7071
+  },
+  "aztec_five_suns vs mandaean_ginza": {
+    "graduated_role_ged": 10.7,
+    "normalized_graduated_role_ged": 0.7133
+  },
+  "aztec_five_suns vs manichaean": {
+    "graduated_role_ged": 11.6,
+    "normalized_graduated_role_ged": 0.6444
+  },
+  "aztec_five_suns vs plotinian_neoplatonic": {
+    "graduated_role_ged": 10.6,
+    "normalized_graduated_role_ged": 0.8833
+  },
+  "aztec_five_suns vs popol_vuh_maya": {
+    "graduated_role_ged": 16.3,
+    "normalized_graduated_role_ged": 0.9056
+  },
+  "aztec_five_suns vs proclan_neoplatonic": {
+    "graduated_role_ged": 11.6,
+    "normalized_graduated_role_ged": 0.7733
+  },
+  "aztec_five_suns vs quranic_miraj": {
+    "graduated_role_ged": 12.9,
+    "normalized_graduated_role_ged": 0.7588
+  },
+  "aztec_five_suns vs samkhya": {
+    "graduated_role_ged": 10.1,
+    "normalized_graduated_role_ged": 0.7214
+  },
+  "aztec_five_suns vs sethian_gnostic": {
+    "graduated_role_ged": 10.0,
+    "normalized_graduated_role_ged": 0.6667
+  },
+  "aztec_five_suns vs taoist_ddj": {
+    "graduated_role_ged": 9.5,
+    "normalized_graduated_role_ged": 0.7917
+  },
+  "aztec_five_suns vs trimorphic_protennoia": {
+    "graduated_role_ged": 7.6,
+    "normalized_graduated_role_ged": 0.5429
+  },
+  "aztec_five_suns vs valentinian_gnostic": {
+    "graduated_role_ged": 10.0,
+    "normalized_graduated_role_ged": 0.625
+  },
+  "aztec_five_suns vs vedic_nasadiya": {
+    "graduated_role_ged": 9.0,
+    "normalized_graduated_role_ged": 0.75
+  },
+  "aztec_five_suns vs vedic_purusha": {
+    "graduated_role_ged": 11.1,
+    "normalized_graduated_role_ged": 0.7929
+  },
+  "book_of_revelation vs bundahishn_zoroastrian": {
+    "graduated_role_ged": 1.3,
+    "normalized_graduated_role_ged": 0.1182
+  },
+  "book_of_revelation vs chaldean": {
+    "graduated_role_ged": 1.9,
+    "normalized_graduated_role_ged": 0.1727
+  },
+  "book_of_revelation vs derveni_orphic": {
+    "graduated_role_ged": 5.0,
+    "normalized_graduated_role_ged": 0.5
+  },
+  "book_of_revelation vs dzogchen_trikaya": {
+    "graduated_role_ged": 4.0,
+    "normalized_graduated_role_ged": 0.4
+  },
+  "book_of_revelation vs enochian_watchers": {
+    "graduated_role_ged": 2.4,
+    "normalized_graduated_role_ged": 0.2182
+  },
+  "book_of_revelation vs genesis_creationist": {
+    "graduated_role_ged": 11.0,
+    "normalized_graduated_role_ged": 0.8462
+  },
+  "book_of_revelation vs gospel_of_mary": {
+    "graduated_role_ged": 8.2,
+    "normalized_graduated_role_ged": 0.5857
+  },
+  "book_of_revelation vs hermetic": {
+    "graduated_role_ged": 7.4,
+    "normalized_graduated_role_ged": 0.5692
+  },
+  "book_of_revelation vs ishraq_illuminationist": {
+    "graduated_role_ged": 3.8,
+    "normalized_graduated_role_ged": 0.3167
+  },
+  "book_of_revelation vs lurianic_kabbalistic": {
+    "graduated_role_ged": 4.7,
+    "normalized_graduated_role_ged": 0.3917
+  },
+  "book_of_revelation vs mandaean_ginza": {
+    "graduated_role_ged": 6.7,
+    "normalized_graduated_role_ged": 0.5154
+  },
+  "book_of_revelation vs manichaean": {
+    "graduated_role_ged": 11.5,
+    "normalized_graduated_role_ged": 0.7188
+  },
+  "book_of_revelation vs plotinian_neoplatonic": {
+    "graduated_role_ged": 3.9,
+    "normalized_graduated_role_ged": 0.39
+  },
+  "book_of_revelation vs popol_vuh_maya": {
+    "graduated_role_ged": 15.7,
+    "normalized_graduated_role_ged": 0.9812
+  },
+  "book_of_revelation vs proclan_neoplatonic": {
+    "graduated_role_ged": 6.8,
+    "normalized_graduated_role_ged": 0.5231
+  },
+  "book_of_revelation vs quranic_miraj": {
+    "graduated_role_ged": 9.9,
+    "normalized_graduated_role_ged": 0.66
+  },
+  "book_of_revelation vs samkhya": {
+    "graduated_role_ged": 3.3,
+    "normalized_graduated_role_ged": 0.275
+  },
+  "book_of_revelation vs sethian_gnostic": {
+    "graduated_role_ged": 6.5,
+    "normalized_graduated_role_ged": 0.5
+  },
+  "book_of_revelation vs taoist_ddj": {
+    "graduated_role_ged": 2.6,
+    "normalized_graduated_role_ged": 0.26
+  },
+  "book_of_revelation vs trimorphic_protennoia": {
+    "graduated_role_ged": 6.2,
+    "normalized_graduated_role_ged": 0.5167
+  },
+  "book_of_revelation vs valentinian_gnostic": {
+    "graduated_role_ged": 8.5,
+    "normalized_graduated_role_ged": 0.6071
+  },
+  "book_of_revelation vs vedic_nasadiya": {
+    "graduated_role_ged": 2.8,
+    "normalized_graduated_role_ged": 0.28
+  },
+  "book_of_revelation vs vedic_purusha": {
+    "graduated_role_ged": 9.1,
+    "normalized_graduated_role_ged": 0.7583
+  },
+  "bundahishn_zoroastrian vs chaldean": {
+    "graduated_role_ged": 2.7,
+    "normalized_graduated_role_ged": 0.2455
+  },
+  "bundahishn_zoroastrian vs derveni_orphic": {
+    "graduated_role_ged": 5.3,
+    "normalized_graduated_role_ged": 0.53
+  },
+  "bundahishn_zoroastrian vs dzogchen_trikaya": {
+    "graduated_role_ged": 5.3,
+    "normalized_graduated_role_ged": 0.53
+  },
+  "bundahishn_zoroastrian vs enochian_watchers": {
+    "graduated_role_ged": 2.7,
+    "normalized_graduated_role_ged": 0.2455
+  },
+  "bundahishn_zoroastrian vs genesis_creationist": {
+    "graduated_role_ged": 10.8,
+    "normalized_graduated_role_ged": 0.8308
+  },
+  "bundahishn_zoroastrian vs gospel_of_mary": {
+    "graduated_role_ged": 9.5,
+    "normalized_graduated_role_ged": 0.6786
+  },
+  "bundahishn_zoroastrian vs hermetic": {
+    "graduated_role_ged": 7.7,
+    "normalized_graduated_role_ged": 0.5923
+  },
+  "bundahishn_zoroastrian vs ishraq_illuminationist": {
+    "graduated_role_ged": 5.1,
+    "normalized_graduated_role_ged": 0.425
+  },
+  "bundahishn_zoroastrian vs lurianic_kabbalistic": {
+    "graduated_role_ged": 5.5,
+    "normalized_graduated_role_ged": 0.4583
+  },
+  "bundahishn_zoroastrian vs mandaean_ginza": {
+    "graduated_role_ged": 8.0,
+    "normalized_graduated_role_ged": 0.6154
+  },
+  "bundahishn_zoroastrian vs manichaean": {
+    "graduated_role_ged": 12.8,
+    "normalized_graduated_role_ged": 0.8
+  },
+  "bundahishn_zoroastrian vs plotinian_neoplatonic": {
+    "graduated_role_ged": 4.6,
+    "normalized_graduated_role_ged": 0.46
+  },
+  "bundahishn_zoroastrian vs popol_vuh_maya": {
+    "graduated_role_ged": 15.3,
+    "normalized_graduated_role_ged": 0.9562
+  },
+  "bundahishn_zoroastrian vs proclan_neoplatonic": {
+    "graduated_role_ged": 7.6,
+    "normalized_graduated_role_ged": 0.5846
+  },
+  "bundahishn_zoroastrian vs quranic_miraj": {
+    "graduated_role_ged": 11.2,
+    "normalized_graduated_role_ged": 0.7467
+  },
+  "bundahishn_zoroastrian vs samkhya": {
+    "graduated_role_ged": 4.6,
+    "normalized_graduated_role_ged": 0.3833
+  },
+  "bundahishn_zoroastrian vs sethian_gnostic": {
+    "graduated_role_ged": 7.2,
+    "normalized_graduated_role_ged": 0.5538
+  },
+  "bundahishn_zoroastrian vs taoist_ddj": {
+    "graduated_role_ged": 3.9,
+    "normalized_graduated_role_ged": 0.39
+  },
+  "bundahishn_zoroastrian vs trimorphic_protennoia": {
+    "graduated_role_ged": 7.0,
+    "normalized_graduated_role_ged": 0.5833
+  },
+  "bundahishn_zoroastrian vs valentinian_gnostic": {
+    "graduated_role_ged": 9.2,
+    "normalized_graduated_role_ged": 0.6571
+  },
+  "bundahishn_zoroastrian vs vedic_nasadiya": {
+    "graduated_role_ged": 3.4,
+    "normalized_graduated_role_ged": 0.34
+  },
+  "bundahishn_zoroastrian vs vedic_purusha": {
+    "graduated_role_ged": 9.2,
+    "normalized_graduated_role_ged": 0.7667
+  },
+  "chaldean vs derveni_orphic": {
+    "graduated_role_ged": 5.0,
+    "normalized_graduated_role_ged": 0.5
+  },
+  "chaldean vs dzogchen_trikaya": {
+    "graduated_role_ged": 4.4,
+    "normalized_graduated_role_ged": 0.44
+  },
+  "chaldean vs enochian_watchers": {
+    "graduated_role_ged": 3.0,
+    "normalized_graduated_role_ged": 0.2727
+  },
+  "chaldean vs genesis_creationist": {
+    "graduated_role_ged": 12.4,
+    "normalized_graduated_role_ged": 0.9538
+  },
+  "chaldean vs gospel_of_mary": {
+    "graduated_role_ged": 8.3,
+    "normalized_graduated_role_ged": 0.5929
+  },
+  "chaldean vs hermetic": {
+    "graduated_role_ged": 9.3,
+    "normalized_graduated_role_ged": 0.7154
+  },
+  "chaldean vs ishraq_illuminationist": {
+    "graduated_role_ged": 4.6,
+    "normalized_graduated_role_ged": 0.3833
+  },
+  "chaldean vs lurianic_kabbalistic": {
+    "graduated_role_ged": 5.6,
+    "normalized_graduated_role_ged": 0.4667
+  },
+  "chaldean vs mandaean_ginza": {
+    "graduated_role_ged": 7.5,
+    "normalized_graduated_role_ged": 0.5769
+  },
+  "chaldean vs manichaean": {
+    "graduated_role_ged": 11.6,
+    "normalized_graduated_role_ged": 0.725
+  },
+  "chaldean vs plotinian_neoplatonic": {
+    "graduated_role_ged": 4.2,
+    "normalized_graduated_role_ged": 0.42
+  },
+  "chaldean vs popol_vuh_maya": {
+    "graduated_role_ged": 16.0,
+    "normalized_graduated_role_ged": 1.0
+  },
+  "chaldean vs proclan_neoplatonic": {
+    "graduated_role_ged": 6.4,
+    "normalized_graduated_role_ged": 0.4923
+  },
+  "chaldean vs quranic_miraj": {
+    "graduated_role_ged": 10.0,
+    "normalized_graduated_role_ged": 0.6667
+  },
+  "chaldean vs samkhya": {
+    "graduated_role_ged": 3.7,
+    "normalized_graduated_role_ged": 0.3083
+  },
+  "chaldean vs sethian_gnostic": {
+    "graduated_role_ged": 6.9,
+    "normalized_graduated_role_ged": 0.5308
+  },
+  "chaldean vs taoist_ddj": {
+    "graduated_role_ged": 3.4,
+    "normalized_graduated_role_ged": 0.34
+  },
+  "chaldean vs trimorphic_protennoia": {
+    "graduated_role_ged": 7.8,
+    "normalized_graduated_role_ged": 0.65
+  },
+  "chaldean vs valentinian_gnostic": {
+    "graduated_role_ged": 8.9,
+    "normalized_graduated_role_ged": 0.6357
+  },
+  "chaldean vs vedic_nasadiya": {
+    "graduated_role_ged": 3.9,
+    "normalized_graduated_role_ged": 0.39
+  },
+  "chaldean vs vedic_purusha": {
+    "graduated_role_ged": 9.6,
+    "normalized_graduated_role_ged": 0.8
+  },
+  "derveni_orphic vs dzogchen_trikaya": {
+    "graduated_role_ged": 3.9,
+    "normalized_graduated_role_ged": 0.4333
+  },
+  "derveni_orphic vs enochian_watchers": {
+    "graduated_role_ged": 5.3,
+    "normalized_graduated_role_ged": 0.53
+  },
+  "derveni_orphic vs genesis_creationist": {
+    "graduated_role_ged": 11.9,
+    "normalized_graduated_role_ged": 0.9917
+  },
+  "derveni_orphic vs gospel_of_mary": {
+    "graduated_role_ged": 12.1,
+    "normalized_graduated_role_ged": 0.9308
+  },
+  "derveni_orphic vs hermetic": {
+    "graduated_role_ged": 8.9,
+    "normalized_graduated_role_ged": 0.7417
+  },
+  "derveni_orphic vs ishraq_illuminationist": {
+    "graduated_role_ged": 7.2,
+    "normalized_graduated_role_ged": 0.6545
+  },
+  "derveni_orphic vs lurianic_kabbalistic": {
+    "graduated_role_ged": 7.3,
+    "normalized_graduated_role_ged": 0.6636
+  },
+  "derveni_orphic vs mandaean_ginza": {
+    "graduated_role_ged": 8.0,
+    "normalized_graduated_role_ged": 0.6667
+  },
+  "derveni_orphic vs manichaean": {
+    "graduated_role_ged": 15.4,
+    "normalized_graduated_role_ged": 1.0267
+  },
+  "derveni_orphic vs plotinian_neoplatonic": {
+    "graduated_role_ged": 3.7,
+    "normalized_graduated_role_ged": 0.4111
+  },
+  "derveni_orphic vs popol_vuh_maya": {
+    "graduated_role_ged": 17.3,
+    "normalized_graduated_role_ged": 1.1533
+  },
+  "derveni_orphic vs proclan_neoplatonic": {
+    "graduated_role_ged": 10.4,
+    "normalized_graduated_role_ged": 0.8667
+  },
+  "derveni_orphic vs quranic_miraj": {
+    "graduated_role_ged": 13.8,
+    "normalized_graduated_role_ged": 0.9857
+  },
+  "derveni_orphic vs samkhya": {
+    "graduated_role_ged": 7.7,
+    "normalized_graduated_role_ged": 0.7
+  },
+  "derveni_orphic vs sethian_gnostic": {
+    "graduated_role_ged": 9.8,
+    "normalized_graduated_role_ged": 0.8167
+  },
+  "derveni_orphic vs taoist_ddj": {
+    "graduated_role_ged": 2.4,
+    "normalized_graduated_role_ged": 0.2667
+  },
+  "derveni_orphic vs trimorphic_protennoia": {
+    "graduated_role_ged": 8.1,
+    "normalized_graduated_role_ged": 0.7364
+  },
+  "derveni_orphic vs valentinian_gnostic": {
+    "graduated_role_ged": 11.8,
+    "normalized_graduated_role_ged": 0.9077
+  },
+  "derveni_orphic vs vedic_nasadiya": {
+    "graduated_role_ged": 2.4,
+    "normalized_graduated_role_ged": 0.2667
+  },
+  "derveni_orphic vs vedic_purusha": {
+    "graduated_role_ged": 8.8,
+    "normalized_graduated_role_ged": 0.8
+  },
+  "dzogchen_trikaya vs enochian_watchers": {
+    "graduated_role_ged": 3.0,
+    "normalized_graduated_role_ged": 0.3
+  },
+  "dzogchen_trikaya vs genesis_creationist": {
+    "graduated_role_ged": 11.0,
+    "normalized_graduated_role_ged": 0.9167
+  },
+  "dzogchen_trikaya vs gospel_of_mary": {
+    "graduated_role_ged": 10.2,
+    "normalized_graduated_role_ged": 0.7846
+  },
+  "dzogchen_trikaya vs hermetic": {
+    "graduated_role_ged": 9.0,
+    "normalized_graduated_role_ged": 0.75
+  },
+  "dzogchen_trikaya vs ishraq_illuminationist": {
+    "graduated_role_ged": 6.3,
+    "normalized_graduated_role_ged": 0.5727
+  },
+  "dzogchen_trikaya vs lurianic_kabbalistic": {
+    "graduated_role_ged": 7.9,
+    "normalized_graduated_role_ged": 0.7182
+  },
+  "dzogchen_trikaya vs mandaean_ginza": {
+    "graduated_role_ged": 6.9,
+    "normalized_graduated_role_ged": 0.575
+  },
+  "dzogchen_trikaya vs manichaean": {
+    "graduated_role_ged": 14.3,
+    "normalized_graduated_role_ged": 0.9533
+  },
+  "dzogchen_trikaya vs plotinian_neoplatonic": {
+    "graduated_role_ged": 1.3,
+    "normalized_graduated_role_ged": 0.1444
+  },
+  "dzogchen_trikaya vs popol_vuh_maya": {
+    "graduated_role_ged": 16.9,
+    "normalized_graduated_role_ged": 1.1267
+  },
+  "dzogchen_trikaya vs proclan_neoplatonic": {
+    "graduated_role_ged": 8.4,
+    "normalized_graduated_role_ged": 0.7
+  },
+  "dzogchen_trikaya vs quranic_miraj": {
+    "graduated_role_ged": 12.2,
+    "normalized_graduated_role_ged": 0.8714
+  },
+  "dzogchen_trikaya vs samkhya": {
+    "graduated_role_ged": 6.3,
+    "normalized_graduated_role_ged": 0.5727
+  },
+  "dzogchen_trikaya vs sethian_gnostic": {
+    "graduated_role_ged": 7.0,
+    "normalized_graduated_role_ged": 0.5833
+  },
+  "dzogchen_trikaya vs taoist_ddj": {
+    "graduated_role_ged": 1.5,
+    "normalized_graduated_role_ged": 0.1667
+  },
+  "dzogchen_trikaya vs trimorphic_protennoia": {
+    "graduated_role_ged": 6.2,
+    "normalized_graduated_role_ged": 0.5636
+  },
+  "dzogchen_trikaya vs valentinian_gnostic": {
+    "graduated_role_ged": 9.0,
+    "normalized_graduated_role_ged": 0.6923
+  },
+  "dzogchen_trikaya vs vedic_nasadiya": {
+    "graduated_role_ged": 2.0,
+    "normalized_graduated_role_ged": 0.2222
+  },
+  "dzogchen_trikaya vs vedic_purusha": {
+    "graduated_role_ged": 8.5,
+    "normalized_graduated_role_ged": 0.7727
+  },
+  "enochian_watchers vs genesis_creationist": {
+    "graduated_role_ged": 11.4,
+    "normalized_graduated_role_ged": 0.8769
+  },
+  "enochian_watchers vs gospel_of_mary": {
+    "graduated_role_ged": 9.6,
+    "normalized_graduated_role_ged": 0.6857
+  },
+  "enochian_watchers vs hermetic": {
+    "graduated_role_ged": 9.3,
+    "normalized_graduated_role_ged": 0.7154
+  },
+  "enochian_watchers vs ishraq_illuminationist": {
+    "graduated_role_ged": 4.7,
+    "normalized_graduated_role_ged": 0.3917
+  },
+  "enochian_watchers vs lurianic_kabbalistic": {
+    "graduated_role_ged": 7.0,
+    "normalized_graduated_role_ged": 0.5833
+  },
+  "enochian_watchers vs mandaean_ginza": {
+    "graduated_role_ged": 5.5,
+    "normalized_graduated_role_ged": 0.4231
+  },
+  "enochian_watchers vs manichaean": {
+    "graduated_role_ged": 12.9,
+    "normalized_graduated_role_ged": 0.8063
+  },
+  "enochian_watchers vs plotinian_neoplatonic": {
+    "graduated_role_ged": 4.3,
+    "normalized_graduated_role_ged": 0.43
+  },
+  "enochian_watchers vs popol_vuh_maya": {
+    "graduated_role_ged": 15.9,
+    "normalized_graduated_role_ged": 0.9938
+  },
+  "enochian_watchers vs proclan_neoplatonic": {
+    "graduated_role_ged": 8.1,
+    "normalized_graduated_role_ged": 0.6231
+  },
+  "enochian_watchers vs quranic_miraj": {
+    "graduated_role_ged": 11.3,
+    "normalized_graduated_role_ged": 0.7533
+  },
+  "enochian_watchers vs samkhya": {
+    "graduated_role_ged": 4.7,
+    "normalized_graduated_role_ged": 0.3917
+  },
+  "enochian_watchers vs sethian_gnostic": {
+    "graduated_role_ged": 6.9,
+    "normalized_graduated_role_ged": 0.5308
+  },
+  "enochian_watchers vs taoist_ddj": {
+    "graduated_role_ged": 4.4,
+    "normalized_graduated_role_ged": 0.44
+  },
+  "enochian_watchers vs trimorphic_protennoia": {
+    "graduated_role_ged": 6.1,
+    "normalized_graduated_role_ged": 0.5083
+  },
+  "enochian_watchers vs valentinian_gnostic": {
+    "graduated_role_ged": 8.9,
+    "normalized_graduated_role_ged": 0.6357
+  },
+  "enochian_watchers vs vedic_nasadiya": {
+    "graduated_role_ged": 4.0,
+    "normalized_graduated_role_ged": 0.4
+  },
+  "enochian_watchers vs vedic_purusha": {
+    "graduated_role_ged": 8.5,
+    "normalized_graduated_role_ged": 0.7083
+  },
+  "genesis_creationist vs gospel_of_mary": {
+    "graduated_role_ged": 14.2,
+    "normalized_graduated_role_ged": 0.8875
+  },
+  "genesis_creationist vs hermetic": {
+    "graduated_role_ged": 11.0,
+    "normalized_graduated_role_ged": 0.7333
+  },
+  "genesis_creationist vs ishraq_illuminationist": {
+    "graduated_role_ged": 11.8,
+    "normalized_graduated_role_ged": 0.8429
+  },
+  "genesis_creationist vs lurianic_kabbalistic": {
+    "graduated_role_ged": 13.5,
+    "normalized_graduated_role_ged": 0.9643
+  },
+  "genesis_creationist vs mandaean_ginza": {
+    "graduated_role_ged": 12.2,
+    "normalized_graduated_role_ged": 0.8133
+  },
+  "genesis_creationist vs manichaean": {
+    "graduated_role_ged": 17.4,
+    "normalized_graduated_role_ged": 0.9667
+  },
+  "genesis_creationist vs plotinian_neoplatonic": {
+    "graduated_role_ged": 11.3,
+    "normalized_graduated_role_ged": 0.9417
+  },
+  "genesis_creationist vs popol_vuh_maya": {
+    "graduated_role_ged": 19.9,
+    "normalized_graduated_role_ged": 1.1056
+  },
+  "genesis_creationist vs proclan_neoplatonic": {
+    "graduated_role_ged": 12.8,
+    "normalized_graduated_role_ged": 0.8533
+  },
+  "genesis_creationist vs quranic_miraj": {
+    "graduated_role_ged": 16.2,
+    "normalized_graduated_role_ged": 0.9529
+  },
+  "genesis_creationist vs samkhya": {
+    "graduated_role_ged": 11.8,
+    "normalized_graduated_role_ged": 0.8429
+  },
+  "genesis_creationist vs sethian_gnostic": {
+    "graduated_role_ged": 12.3,
+    "normalized_graduated_role_ged": 0.82
+  },
+  "genesis_creationist vs taoist_ddj": {
+    "graduated_role_ged": 11.0,
+    "normalized_graduated_role_ged": 0.9167
+  },
+  "genesis_creationist vs trimorphic_protennoia": {
+    "graduated_role_ged": 9.0,
+    "normalized_graduated_role_ged": 0.6429
+  },
+  "genesis_creationist vs valentinian_gnostic": {
+    "graduated_role_ged": 12.8,
+    "normalized_graduated_role_ged": 0.8
+  },
+  "genesis_creationist vs vedic_nasadiya": {
+    "graduated_role_ged": 11.0,
+    "normalized_graduated_role_ged": 0.9167
+  },
+  "genesis_creationist vs vedic_purusha": {
+    "graduated_role_ged": 8.4,
+    "normalized_graduated_role_ged": 0.6
+  },
+  "gospel_of_mary vs hermetic": {
+    "graduated_role_ged": 10.6,
+    "normalized_graduated_role_ged": 0.6625
+  },
+  "gospel_of_mary vs ishraq_illuminationist": {
+    "graduated_role_ged": 7.5,
+    "normalized_graduated_role_ged": 0.5
+  },
+  "gospel_of_mary vs lurianic_kabbalistic": {
+    "graduated_role_ged": 9.9,
+    "normalized_graduated_role_ged": 0.66
+  },
+  "gospel_of_mary vs mandaean_ginza": {
+    "graduated_role_ged": 8.9,
+    "normalized_graduated_role_ged": 0.5563
+  },
+  "gospel_of_mary vs manichaean": {
+    "graduated_role_ged": 7.8,
+    "normalized_graduated_role_ged": 0.4105
+  },
+  "gospel_of_mary vs plotinian_neoplatonic": {
+    "graduated_role_ged": 10.5,
+    "normalized_graduated_role_ged": 0.8077
+  },
+  "gospel_of_mary vs popol_vuh_maya": {
+    "graduated_role_ged": 18.3,
+    "normalized_graduated_role_ged": 0.9632
+  },
+  "gospel_of_mary vs proclan_neoplatonic": {
+    "graduated_role_ged": 5.5,
+    "normalized_graduated_role_ged": 0.3438
+  },
+  "gospel_of_mary vs quranic_miraj": {
+    "graduated_role_ged": 2.6,
+    "normalized_graduated_role_ged": 0.1444
+  },
+  "gospel_of_mary vs samkhya": {
+    "graduated_role_ged": 6.5,
+    "normalized_graduated_role_ged": 0.4333
+  },
+  "gospel_of_mary vs sethian_gnostic": {
+    "graduated_role_ged": 7.5,
+    "normalized_graduated_role_ged": 0.4688
+  },
+  "gospel_of_mary vs taoist_ddj": {
+    "graduated_role_ged": 9.7,
+    "normalized_graduated_role_ged": 0.7462
+  },
+  "gospel_of_mary vs trimorphic_protennoia": {
+    "graduated_role_ged": 11.3,
+    "normalized_graduated_role_ged": 0.7533
+  },
+  "gospel_of_mary vs valentinian_gnostic": {
+    "graduated_role_ged": 6.9,
+    "normalized_graduated_role_ged": 0.4059
+  },
+  "gospel_of_mary vs vedic_nasadiya": {
+    "graduated_role_ged": 10.2,
+    "normalized_graduated_role_ged": 0.7846
+  },
+  "gospel_of_mary vs vedic_purusha": {
+    "graduated_role_ged": 14.3,
+    "normalized_graduated_role_ged": 0.9533
+  },
+  "hermetic vs ishraq_illuminationist": {
+    "graduated_role_ged": 9.0,
+    "normalized_graduated_role_ged": 0.6429
+  },
+  "hermetic vs lurianic_kabbalistic": {
+    "graduated_role_ged": 8.8,
+    "normalized_graduated_role_ged": 0.6286
+  },
+  "hermetic vs mandaean_ginza": {
+    "graduated_role_ged": 9.3,
+    "normalized_graduated_role_ged": 0.62
+  },
+  "hermetic vs manichaean": {
+    "graduated_role_ged": 10.9,
+    "normalized_graduated_role_ged": 0.6056
+  },
+  "hermetic vs plotinian_neoplatonic": {
+    "graduated_role_ged": 10.0,
+    "normalized_graduated_role_ged": 0.8333
+  },
+  "hermetic vs popol_vuh_maya": {
+    "graduated_role_ged": 13.7,
+    "normalized_graduated_role_ged": 0.7611
+  },
+  "hermetic vs proclan_neoplatonic": {
+    "graduated_role_ged": 9.2,
+    "normalized_graduated_role_ged": 0.6133
+  },
+  "hermetic vs quranic_miraj": {
+    "graduated_role_ged": 12.1,
+    "normalized_graduated_role_ged": 0.7118
+  },
+  "hermetic vs samkhya": {
+    "graduated_role_ged": 8.5,
+    "normalized_graduated_role_ged": 0.6071
+  },
+  "hermetic vs sethian_gnostic": {
+    "graduated_role_ged": 6.0,
+    "normalized_graduated_role_ged": 0.4
+  },
+  "hermetic vs taoist_ddj": {
+    "graduated_role_ged": 8.9,
+    "normalized_graduated_role_ged": 0.7417
+  },
+  "hermetic vs trimorphic_protennoia": {
+    "graduated_role_ged": 8.7,
+    "normalized_graduated_role_ged": 0.6214
+  },
+  "hermetic vs valentinian_gnostic": {
+    "graduated_role_ged": 8.0,
+    "normalized_graduated_role_ged": 0.5
+  },
+  "hermetic vs vedic_nasadiya": {
+    "graduated_role_ged": 8.4,
+    "normalized_graduated_role_ged": 0.7
+  },
+  "hermetic vs vedic_purusha": {
+    "graduated_role_ged": 11.4,
+    "normalized_graduated_role_ged": 0.8143
+  },
+  "ishraq_illuminationist vs lurianic_kabbalistic": {
+    "graduated_role_ged": 5.5,
+    "normalized_graduated_role_ged": 0.4231
+  },
+  "ishraq_illuminationist vs mandaean_ginza": {
+    "graduated_role_ged": 7.2,
+    "normalized_graduated_role_ged": 0.5143
+  },
+  "ishraq_illuminationist vs manichaean": {
+    "graduated_role_ged": 12.0,
+    "normalized_graduated_role_ged": 0.7059
+  },
+  "ishraq_illuminationist vs plotinian_neoplatonic": {
+    "graduated_role_ged": 5.7,
+    "normalized_graduated_role_ged": 0.5182
+  },
+  "ishraq_illuminationist vs popol_vuh_maya": {
+    "graduated_role_ged": 16.0,
+    "normalized_graduated_role_ged": 0.9412
+  },
+  "ishraq_illuminationist vs proclan_neoplatonic": {
+    "graduated_role_ged": 4.7,
+    "normalized_graduated_role_ged": 0.3357
+  },
+  "ishraq_illuminationist vs quranic_miraj": {
+    "graduated_role_ged": 9.2,
+    "normalized_graduated_role_ged": 0.575
+  },
+  "ishraq_illuminationist vs samkhya": {
+    "graduated_role_ged": 1.0,
+    "normalized_graduated_role_ged": 0.0769
+  },
+  "ishraq_illuminationist vs sethian_gnostic": {
+    "graduated_role_ged": 5.5,
+    "normalized_graduated_role_ged": 0.3929
+  },
+  "ishraq_illuminationist vs taoist_ddj": {
+    "graduated_role_ged": 5.8,
+    "normalized_graduated_role_ged": 0.5273
+  },
+  "ishraq_illuminationist vs trimorphic_protennoia": {
+    "graduated_role_ged": 7.2,
+    "normalized_graduated_role_ged": 0.5538
+  },
+  "ishraq_illuminationist vs valentinian_gnostic": {
+    "graduated_role_ged": 7.5,
+    "normalized_graduated_role_ged": 0.5
+  },
+  "ishraq_illuminationist vs vedic_nasadiya": {
+    "graduated_role_ged": 6.3,
+    "normalized_graduated_role_ged": 0.5727
+  },
+  "ishraq_illuminationist vs vedic_purusha": {
+    "graduated_role_ged": 10.1,
+    "normalized_graduated_role_ged": 0.7769
+  },
+  "lurianic_kabbalistic vs mandaean_ginza": {
+    "graduated_role_ged": 8.0,
+    "normalized_graduated_role_ged": 0.5714
+  },
+  "lurianic_kabbalistic vs manichaean": {
+    "graduated_role_ged": 14.1,
+    "normalized_graduated_role_ged": 0.8294
+  },
+  "lurianic_kabbalistic vs plotinian_neoplatonic": {
+    "graduated_role_ged": 7.5,
+    "normalized_graduated_role_ged": 0.6818
+  },
+  "lurianic_kabbalistic vs popol_vuh_maya": {
+    "graduated_role_ged": 14.5,
+    "normalized_graduated_role_ged": 0.8529
+  },
+  "lurianic_kabbalistic vs proclan_neoplatonic": {
+    "graduated_role_ged": 7.9,
+    "normalized_graduated_role_ged": 0.5643
+  },
+  "lurianic_kabbalistic vs quranic_miraj": {
+    "graduated_role_ged": 11.4,
+    "normalized_graduated_role_ged": 0.7125
+  },
+  "lurianic_kabbalistic vs samkhya": {
+    "graduated_role_ged": 5.0,
+    "normalized_graduated_role_ged": 0.3846
+  },
+  "lurianic_kabbalistic vs sethian_gnostic": {
+    "graduated_role_ged": 7.2,
+    "normalized_graduated_role_ged": 0.5143
+  },
+  "lurianic_kabbalistic vs taoist_ddj": {
+    "graduated_role_ged": 6.4,
+    "normalized_graduated_role_ged": 0.5818
+  },
+  "lurianic_kabbalistic vs trimorphic_protennoia": {
+    "graduated_role_ged": 8.7,
+    "normalized_graduated_role_ged": 0.6692
+  },
+  "lurianic_kabbalistic vs valentinian_gnostic": {
+    "graduated_role_ged": 9.2,
+    "normalized_graduated_role_ged": 0.6133
+  },
+  "lurianic_kabbalistic vs vedic_nasadiya": {
+    "graduated_role_ged": 5.9,
+    "normalized_graduated_role_ged": 0.5364
+  },
+  "lurianic_kabbalistic vs vedic_purusha": {
+    "graduated_role_ged": 8.8,
+    "normalized_graduated_role_ged": 0.6769
+  },
+  "mandaean_ginza vs manichaean": {
+    "graduated_role_ged": 12.3,
+    "normalized_graduated_role_ged": 0.6833
+  },
+  "mandaean_ginza vs plotinian_neoplatonic": {
+    "graduated_role_ged": 7.7,
+    "normalized_graduated_role_ged": 0.6417
+  },
+  "mandaean_ginza vs popol_vuh_maya": {
+    "graduated_role_ged": 15.5,
+    "normalized_graduated_role_ged": 0.8611
+  },
+  "mandaean_ginza vs proclan_neoplatonic": {
+    "graduated_role_ged": 7.8,
+    "normalized_graduated_role_ged": 0.52
+  },
+  "mandaean_ginza vs quranic_miraj": {
+    "graduated_role_ged": 10.9,
+    "normalized_graduated_role_ged": 0.6412
+  },
+  "mandaean_ginza vs samkhya": {
+    "graduated_role_ged": 7.0,
+    "normalized_graduated_role_ged": 0.5
+  },
+  "mandaean_ginza vs sethian_gnostic": {
+    "graduated_role_ged": 6.9,
+    "normalized_graduated_role_ged": 0.46
+  },
+  "mandaean_ginza vs taoist_ddj": {
+    "graduated_role_ged": 6.4,
+    "normalized_graduated_role_ged": 0.5333
+  },
+  "mandaean_ginza vs trimorphic_protennoia": {
+    "graduated_role_ged": 7.6,
+    "normalized_graduated_role_ged": 0.5429
+  },
+  "mandaean_ginza vs valentinian_gnostic": {
+    "graduated_role_ged": 8.7,
+    "normalized_graduated_role_ged": 0.5437
+  },
+  "mandaean_ginza vs vedic_nasadiya": {
+    "graduated_role_ged": 6.9,
+    "normalized_graduated_role_ged": 0.575
+  },
+  "mandaean_ginza vs vedic_purusha": {
+    "graduated_role_ged": 11.4,
+    "normalized_graduated_role_ged": 0.8143
+  },
+  "manichaean vs plotinian_neoplatonic": {
+    "graduated_role_ged": 14.6,
+    "normalized_graduated_role_ged": 0.9733
+  },
+  "manichaean vs popol_vuh_maya": {
+    "graduated_role_ged": 16.8,
+    "normalized_graduated_role_ged": 0.8
+  },
+  "manichaean vs proclan_neoplatonic": {
+    "graduated_role_ged": 10.5,
+    "normalized_graduated_role_ged": 0.5833
+  },
+  "manichaean vs quranic_miraj": {
+    "graduated_role_ged": 6.7,
+    "normalized_graduated_role_ged": 0.335
+  },
+  "manichaean vs samkhya": {
+    "graduated_role_ged": 11.0,
+    "normalized_graduated_role_ged": 0.6471
+  },
+  "manichaean vs sethian_gnostic": {
+    "graduated_role_ged": 10.7,
+    "normalized_graduated_role_ged": 0.5944
+  },
+  "manichaean vs taoist_ddj": {
+    "graduated_role_ged": 13.8,
+    "normalized_graduated_role_ged": 0.92
+  },
+  "manichaean vs trimorphic_protennoia": {
+    "graduated_role_ged": 14.0,
+    "normalized_graduated_role_ged": 0.8235
+  },
+  "manichaean vs valentinian_gnostic": {
+    "graduated_role_ged": 9.7,
+    "normalized_graduated_role_ged": 0.5105
+  },
+  "manichaean vs vedic_nasadiya": {
+    "graduated_role_ged": 14.0,
+    "normalized_graduated_role_ged": 0.9333
+  },
+  "manichaean vs vedic_purusha": {
+    "graduated_role_ged": 17.7,
+    "normalized_graduated_role_ged": 1.0412
+  },
+  "plotinian_neoplatonic vs popol_vuh_maya": {
+    "graduated_role_ged": 17.3,
+    "normalized_graduated_role_ged": 1.1533
+  },
+  "plotinian_neoplatonic vs proclan_neoplatonic": {
+    "graduated_role_ged": 7.1,
+    "normalized_graduated_role_ged": 0.5917
+  },
+  "plotinian_neoplatonic vs quranic_miraj": {
+    "graduated_role_ged": 12.5,
+    "normalized_graduated_role_ged": 0.8929
+  },
+  "plotinian_neoplatonic vs samkhya": {
+    "graduated_role_ged": 6.1,
+    "normalized_graduated_role_ged": 0.5545
+  },
+  "plotinian_neoplatonic vs sethian_gnostic": {
+    "graduated_role_ged": 7.8,
+    "normalized_graduated_role_ged": 0.65
+  },
+  "plotinian_neoplatonic vs taoist_ddj": {
+    "graduated_role_ged": 1.3,
+    "normalized_graduated_role_ged": 0.1444
+  },
+  "plotinian_neoplatonic vs trimorphic_protennoia": {
+    "graduated_role_ged": 7.0,
+    "normalized_graduated_role_ged": 0.6364
+  },
+  "plotinian_neoplatonic vs valentinian_gnostic": {
+    "graduated_role_ged": 9.8,
+    "normalized_graduated_role_ged": 0.7538
+  },
+  "plotinian_neoplatonic vs vedic_nasadiya": {
+    "graduated_role_ged": 1.8,
+    "normalized_graduated_role_ged": 0.2
+  },
+  "plotinian_neoplatonic vs vedic_purusha": {
+    "graduated_role_ged": 8.6,
+    "normalized_graduated_role_ged": 0.7818
+  },
+  "popol_vuh_maya vs proclan_neoplatonic": {
+    "graduated_role_ged": 16.4,
+    "normalized_graduated_role_ged": 0.9111
+  },
+  "popol_vuh_maya vs quranic_miraj": {
+    "graduated_role_ged": 15.4,
+    "normalized_graduated_role_ged": 0.77
+  },
+  "popol_vuh_maya vs samkhya": {
+    "graduated_role_ged": 16.3,
+    "normalized_graduated_role_ged": 0.9588
+  },
+  "popol_vuh_maya vs sethian_gnostic": {
+    "graduated_role_ged": 13.9,
+    "normalized_graduated_role_ged": 0.7722
+  },
+  "popol_vuh_maya vs taoist_ddj": {
+    "graduated_role_ged": 16.7,
+    "normalized_graduated_role_ged": 1.1133
+  },
+  "popol_vuh_maya vs trimorphic_protennoia": {
+    "graduated_role_ged": 14.9,
+    "normalized_graduated_role_ged": 0.8765
+  },
+  "popol_vuh_maya vs valentinian_gnostic": {
+    "graduated_role_ged": 13.0,
+    "normalized_graduated_role_ged": 0.6842
+  },
+  "popol_vuh_maya vs vedic_nasadiya": {
+    "graduated_role_ged": 16.3,
+    "normalized_graduated_role_ged": 1.0867
+  },
+  "popol_vuh_maya vs vedic_purusha": {
+    "graduated_role_ged": 12.6,
+    "normalized_graduated_role_ged": 0.7412
+  },
+  "proclan_neoplatonic vs quranic_miraj": {
+    "graduated_role_ged": 7.5,
+    "normalized_graduated_role_ged": 0.4412
+  },
+  "proclan_neoplatonic vs samkhya": {
+    "graduated_role_ged": 3.7,
+    "normalized_graduated_role_ged": 0.2643
+  },
+  "proclan_neoplatonic vs sethian_gnostic": {
+    "graduated_role_ged": 4.8,
+    "normalized_graduated_role_ged": 0.32
+  },
+  "proclan_neoplatonic vs taoist_ddj": {
+    "graduated_role_ged": 8.0,
+    "normalized_graduated_role_ged": 0.6667
+  },
+  "proclan_neoplatonic vs trimorphic_protennoia": {
+    "graduated_role_ged": 9.1,
+    "normalized_graduated_role_ged": 0.65
+  },
+  "proclan_neoplatonic vs valentinian_gnostic": {
+    "graduated_role_ged": 6.8,
+    "normalized_graduated_role_ged": 0.425
+  },
+  "proclan_neoplatonic vs vedic_nasadiya": {
+    "graduated_role_ged": 8.5,
+    "normalized_graduated_role_ged": 0.7083
+  },
+  "proclan_neoplatonic vs vedic_purusha": {
+    "graduated_role_ged": 12.1,
+    "normalized_graduated_role_ged": 0.8643
+  },
+  "quranic_miraj vs samkhya": {
+    "graduated_role_ged": 8.2,
+    "normalized_graduated_role_ged": 0.5125
+  },
+  "quranic_miraj vs sethian_gnostic": {
+    "graduated_role_ged": 9.2,
+    "normalized_graduated_role_ged": 0.5412
+  },
+  "quranic_miraj vs taoist_ddj": {
+    "graduated_role_ged": 11.4,
+    "normalized_graduated_role_ged": 0.8143
+  },
+  "quranic_miraj vs trimorphic_protennoia": {
+    "graduated_role_ged": 13.3,
+    "normalized_graduated_role_ged": 0.8313
+  },
+  "quranic_miraj vs valentinian_gnostic": {
+    "graduated_role_ged": 8.4,
+    "normalized_graduated_role_ged": 0.4667
+  },
+  "quranic_miraj vs vedic_nasadiya": {
+    "graduated_role_ged": 11.9,
+    "normalized_graduated_role_ged": 0.85
+  },
+  "quranic_miraj vs vedic_purusha": {
+    "graduated_role_ged": 16.3,
+    "normalized_graduated_role_ged": 1.0187
+  },
+  "samkhya vs sethian_gnostic": {
+    "graduated_role_ged": 5.0,
+    "normalized_graduated_role_ged": 0.3571
+  },
+  "samkhya vs taoist_ddj": {
+    "graduated_role_ged": 5.4,
+    "normalized_graduated_role_ged": 0.4909
+  },
+  "samkhya vs trimorphic_protennoia": {
+    "graduated_role_ged": 7.2,
+    "normalized_graduated_role_ged": 0.5538
+  },
+  "samkhya vs valentinian_gnostic": {
+    "graduated_role_ged": 7.0,
+    "normalized_graduated_role_ged": 0.4667
+  },
+  "samkhya vs vedic_nasadiya": {
+    "graduated_role_ged": 5.9,
+    "normalized_graduated_role_ged": 0.5364
+  },
+  "samkhya vs vedic_purusha": {
+    "graduated_role_ged": 10.1,
+    "normalized_graduated_role_ged": 0.7769
+  },
+  "sethian_gnostic vs taoist_ddj": {
+    "graduated_role_ged": 8.5,
+    "normalized_graduated_role_ged": 0.7083
+  },
+  "sethian_gnostic vs trimorphic_protennoia": {
+    "graduated_role_ged": 8.9,
+    "normalized_graduated_role_ged": 0.6357
+  },
+  "sethian_gnostic vs valentinian_gnostic": {
+    "graduated_role_ged": 2.0,
+    "normalized_graduated_role_ged": 0.125
+  },
+  "sethian_gnostic vs vedic_nasadiya": {
+    "graduated_role_ged": 8.4,
+    "normalized_graduated_role_ged": 0.7
+  },
+  "sethian_gnostic vs vedic_purusha": {
+    "graduated_role_ged": 11.6,
+    "normalized_graduated_role_ged": 0.8286
+  },
+  "taoist_ddj vs trimorphic_protennoia": {
+    "graduated_role_ged": 6.7,
+    "normalized_graduated_role_ged": 0.6091
+  },
+  "taoist_ddj vs valentinian_gnostic": {
+    "graduated_role_ged": 10.5,
+    "normalized_graduated_role_ged": 0.8077
+  },
+  "taoist_ddj vs vedic_nasadiya": {
+    "graduated_role_ged": 0.5,
+    "normalized_graduated_role_ged": 0.0556
+  },
+  "taoist_ddj vs vedic_purusha": {
+    "graduated_role_ged": 8.5,
+    "normalized_graduated_role_ged": 0.7727
+  },
+  "trimorphic_protennoia vs valentinian_gnostic": {
+    "graduated_role_ged": 9.1,
+    "normalized_graduated_role_ged": 0.6067
+  },
+  "trimorphic_protennoia vs vedic_nasadiya": {
+    "graduated_role_ged": 6.2,
+    "normalized_graduated_role_ged": 0.5636
+  },
+  "trimorphic_protennoia vs vedic_purusha": {
+    "graduated_role_ged": 10.1,
+    "normalized_graduated_role_ged": 0.7769
+  },
+  "valentinian_gnostic vs vedic_nasadiya": {
+    "graduated_role_ged": 10.4,
+    "normalized_graduated_role_ged": 0.8
+  },
+  "valentinian_gnostic vs vedic_purusha": {
+    "graduated_role_ged": 12.2,
+    "normalized_graduated_role_ged": 0.8133
+  },
+  "vedic_nasadiya vs vedic_purusha": {
+    "graduated_role_ged": 8.0,
+    "normalized_graduated_role_ged": 0.7273
+  }
+}
