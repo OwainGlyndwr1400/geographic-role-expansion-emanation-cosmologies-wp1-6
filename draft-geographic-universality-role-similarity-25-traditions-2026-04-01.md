@@ -6,7 +6,7 @@ Independent Researchers, Awen Grid Programme, Swansea, Wales, United Kingdom
 - ORCID (Ceisiwr): 0009-0004-4577-5253
 
 
-Zenodo - Ceisiwr, Erydir, and Lumos Aureon. 'Geographic Universality and Graduated Role-Similarity: Mesoamerican, Tibetan, and Mandaean Traditions in the Emanation Topology Corpus (25 Traditions)'. Zenodo, [date]. [DOI].
+Zenodo - Ceisiwr, Erydir, and Lumos Aureon. 'Geographic Universality and Graduated Role-Similarity: Mesoamerican, Tibetan, and Mandaean Traditions in the Emanation Topology Corpus (25 Traditions)'. Zenodo, 1 April 2026. https://doi.org/10.5281/zenodo.19368287.
 ---
 
 

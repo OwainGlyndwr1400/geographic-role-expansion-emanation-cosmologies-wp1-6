@@ -154,7 +154,7 @@ First work package to engage Boyer (2001), Barrett (2004), and Whitehouse (2004)
 | 1.3 | 14 | [structural-attractors-emanation-cosmologies-wp1-3](https://github.com/OwainGlyndwr1400/structural-attractors-emanation-cosmologies-wp1-3) | [10.5281/zenodo.19324327](https://doi.org/10.5281/zenodo.19324327) |
 | 1.4 | 17 | [geographic-generality-emanation-cosmologies-wp1-4](https://github.com/OwainGlyndwr1400/geographic-generality-emanation-cosmologies-wp1-4) | [10.5281/zenodo.19340999](https://doi.org/10.5281/zenodo.19340999) |
 | 1.5 | 22 | [tier2-expansion-emanation-cosmologies-wp1-5](https://github.com/OwainGlyndwr1400/tier2-expansion-emanation-cosmologies-wp1-5) | [10.5281/zenodo.19362550](https://doi.org/10.5281/zenodo.19362550) |
-| **1.6** | **25** | **this repository** | **[pending]** |
+| **1.6** | **25** | **this repository** | **[10.5281/zenodo.19368287](https://doi.org/10.5281/zenodo.19368287)** |
 
 
 ## Licence
